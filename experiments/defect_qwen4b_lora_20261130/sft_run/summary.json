@@ -1,0 +1,30 @@
+{
+  "training_rows": 2000,
+  "dev_rows": 104,
+  "rank": 8,
+  "trainable_parameters": 16515072,
+  "epochs": 2,
+  "max_train_tokens": 1253,
+  "history": [
+    {
+      "epoch": 0,
+      "dev_loss": 6.819421962542343
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.5380700646458062,
+      "dev_loss": 0.05577781947247176
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.047419990629074316,
+      "dev_loss": 0.05099416877590093
+    }
+  ],
+  "seconds": 900.66,
+  "peak_gib": 8.73,
+  "reloaded": true,
+  "generated_action_match": 15,
+  "generated_action_valid": 32,
+  "generated_action_n": 32
+}

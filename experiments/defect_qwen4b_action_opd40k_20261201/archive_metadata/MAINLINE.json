@@ -1,0 +1,127 @@
+{
+  "name": "动作40K",
+  "base_model": "Qwen/Qwen3-4B",
+  "base_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "adapter": "defect_qwen4b_action_opd40k_20261201/training/full/adapter_40000.pt",
+  "adapter_sha256": "077916172f67bde4409c9be879a848798c6cd341e045502439ed4eadf5415b6e",
+  "default_decode": "direct",
+  "game_version": "v0.111.1",
+  "character": "DEFECT",
+  "ascension": 10,
+  "seed_manifest_sha256": "8e7ba86684ee38cb68b5d2716fc5bf5bda3791cb3a8fe3d54f27634fe7782f2d",
+  "training_examples": 40000,
+  "training_data_sha256": "90afa937daf5dcc56998ca0fe9b2c01de748665b1a0ad74464d0d48e3934d52f",
+  "validation_data_sha256": "5af5eee30c23038d10b109d4302a29e2250f14ae404b9db26cc3042ab9aafa67",
+  "initial_adapter_sha256": "91de9e297cbd8dcc1e82bf8e55f36ba10eaccd32ecaeca77e59cc08f66ea17af",
+  "teacher_sha256": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e",
+  "python": "3.11.5",
+  "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.31",
+  "base_files": {
+    "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "model.safetensors.index.json": "6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2",
+    "revision.txt": "9a1cbf13889fd966c73b6d54d1a1a1b913cab71320e14bebf7ab800dc79dfe4b",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "weights.sha256": "cf184c46cb944158a4339c8b4b3a2334620d0f9b719d3f09737364816c1f8611"
+  },
+  "validation": {
+    "overall": {
+      "n": 999,
+      "exact": 650,
+      "equivalent": 679
+    },
+    "macro": {
+      "n": 499,
+      "exact": 354,
+      "equivalent": 371
+    },
+    "card_take": {
+      "n": 193,
+      "exact": 146,
+      "equivalent": 146
+    },
+    "shop": {
+      "n": 95,
+      "exact": 57,
+      "equivalent": 57
+    },
+    "play": {
+      "n": 275,
+      "exact": 153,
+      "equivalent": 160
+    },
+    "combat": {
+      "n": 500,
+      "exact": 296,
+      "equivalent": 308
+    },
+    "combat_select": {
+      "n": 80,
+      "exact": 45,
+      "equivalent": 49
+    },
+    "potion": {
+      "n": 45,
+      "exact": 20,
+      "equivalent": 21
+    },
+    "macro_select": {
+      "n": 65,
+      "exact": 35,
+      "equivalent": 52
+    },
+    "rest": {
+      "n": 37,
+      "exact": 28,
+      "equivalent": 28
+    },
+    "end_turn": {
+      "n": 100,
+      "exact": 78,
+      "equivalent": 78
+    },
+    "reward": {
+      "n": 17,
+      "exact": 17,
+      "equivalent": 17
+    },
+    "card_skip": {
+      "n": 32,
+      "exact": 22,
+      "equivalent": 22
+    },
+    "map": {
+      "n": 60,
+      "exact": 49,
+      "equivalent": 49
+    }
+  },
+  "test": {
+    "direct": {
+      "requested": 50,
+      "completed": 50,
+      "wins": 1,
+      "win_rate": 0.02,
+      "mean_floor": 32.14,
+      "median_floor": 33.0,
+      "max_floor": 49,
+      "mean_battles_won": 13.56,
+      "incomplete": []
+    },
+    "reason256": {
+      "requested": 50,
+      "completed": 50,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_floor": 20.68,
+      "median_floor": 17.0,
+      "max_floor": 46,
+      "mean_battles_won": 16.1,
+      "incomplete": [],
+      "generated": 13619,
+      "empty_reasons": 0,
+      "reason_token_limits": 337
+    }
+  }
+}

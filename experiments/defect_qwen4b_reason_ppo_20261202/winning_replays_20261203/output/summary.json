@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "seeds": [
+      "D7J65ZBA",
+      "6BB69CEW"
+    ],
+    "version": "v0.111.1",
+    "ascension": 10,
+    "reason_tokens": 256,
+    "sample": false,
+    "parallel": 2,
+    "original_eval_parallel": 16,
+    "ppo_sha256": "d6b44f7aa5c3b83fa2996efe63766482e1c50c05af47a4a161ed7f46cb1993db",
+    "macro_sha256": "077916172f67bde4409c9be879a848798c6cd341e045502439ed4eadf5415b6e"
+  },
+  "games": {
+    "D7J65ZBA": {
+      "seed": "D7J65ZBA",
+      "termination": "done",
+      "floor": 49,
+      "hp": 0,
+      "steps": 748,
+      "win": true,
+      "battles_won": 23,
+      "reason_count": 543,
+      "same_actions_as_original": false,
+      "shared_action_prefix_length": 47,
+      "seconds": 2866.75,
+      "replay_verified": true
+    },
+    "6BB69CEW": {
+      "seed": "6BB69CEW",
+      "termination": "done",
+      "floor": 49,
+      "hp": 0,
+      "steps": 901,
+      "win": false,
+      "battles_won": 21,
+      "reason_count": 680,
+      "same_actions_as_original": false,
+      "shared_action_prefix_length": 76,
+      "seconds": 3407.23,
+      "replay_verified": true
+    }
+  }
+}

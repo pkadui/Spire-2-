@@ -1,0 +1,157 @@
+{
+  "config": {
+    "character": "IRONCLAD",
+    "ascension": 0,
+    "mode": "direct",
+    "game_version": "v0.111.1",
+    "namespace": "JOB:Ironclad:A0:action40k:direct10:20261202",
+    "seeds": [
+      "GFQSERRH",
+      "7E5RGG4T",
+      "V646G5DQ",
+      "QGYNDS79",
+      "PZS77CSD",
+      "RSSDJAFU",
+      "43H4385B",
+      "HTXZZ3D2",
+      "K4V4GJ34",
+      "6R6RN5X9"
+    ],
+    "checkpoint": "defect_qwen4b_action_opd40k_20261201/training/full/adapter_40000.pt",
+    "checkpoint_sha256": "077916172f67bde4409c9be879a848798c6cd341e045502439ed4eadf5415b6e",
+    "renderer": "same as the prior Ironclad test"
+  },
+  "metrics": {
+    "requested": 10,
+    "completed": 10,
+    "wins": 0,
+    "win_rate": 0.0,
+    "mean_floor": 25.4,
+    "median_floor": 20.5,
+    "max_floor": 48,
+    "mean_battles_won": 10.6,
+    "incomplete": []
+  },
+  "runs": [
+    {
+      "seed": "GFQSERRH",
+      "termination": "done",
+      "floor": 33,
+      "hp": 0,
+      "steps": 613,
+      "win": false,
+      "battles_won": 14,
+      "max_candidates": 17,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "7E5RGG4T",
+      "termination": "done",
+      "floor": 24,
+      "hp": 0,
+      "steps": 446,
+      "win": false,
+      "battles_won": 12,
+      "max_candidates": 22,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "V646G5DQ",
+      "termination": "done",
+      "floor": 39,
+      "hp": 0,
+      "steps": 749,
+      "win": false,
+      "battles_won": 18,
+      "max_candidates": 21,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "QGYNDS79",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 319,
+      "win": false,
+      "battles_won": 7,
+      "max_candidates": 19,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "PZS77CSD",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 220,
+      "win": false,
+      "battles_won": 7,
+      "max_candidates": 15,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "RSSDJAFU",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 228,
+      "win": false,
+      "battles_won": 6,
+      "max_candidates": 17,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "43H4385B",
+      "termination": "done",
+      "floor": 11,
+      "hp": 0,
+      "steps": 150,
+      "win": false,
+      "battles_won": 4,
+      "max_candidates": 18,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "HTXZZ3D2",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 214,
+      "win": false,
+      "battles_won": 5,
+      "max_candidates": 13,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "K4V4GJ34",
+      "termination": "done",
+      "floor": 48,
+      "hp": 0,
+      "steps": 875,
+      "win": false,
+      "battles_won": 21,
+      "max_candidates": 33,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "6R6RN5X9",
+      "termination": "done",
+      "floor": 31,
+      "hp": 0,
+      "steps": 371,
+      "win": false,
+      "battles_won": 12,
+      "max_candidates": 23,
+      "over_old_limit": 0,
+      "replay_verified": true
+    }
+  ]
+}

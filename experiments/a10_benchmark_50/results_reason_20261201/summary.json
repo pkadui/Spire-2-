@@ -1,0 +1,516 @@
+{
+  "config": {
+    "dataset": {
+      "name": "A10-Test50-v1",
+      "game_version": "v0.111.1",
+      "mode": "run",
+      "character": "DEFECT",
+      "ascension": 10,
+      "seed_count": 50,
+      "selection": {
+        "method": "sha256_base32_low_five_bits",
+        "namespace": "JOB:Defect:A10:v0.111.1:Test50:v1",
+        "index_format": "04d",
+        "first_index": 0,
+        "alphabet": "23456789ABCDEFGHJKLMNPQRSTUVWXYZ",
+        "seed_length": 8
+      },
+      "seeds": [
+        "S9EEG2JU",
+        "77SX6H9X",
+        "Z5JPJ863",
+        "7ZEQ8R8U",
+        "54HC227H",
+        "2MVJCC9T",
+        "HBMPXEXF",
+        "XTCA3PJ3",
+        "WFRKFC5F",
+        "K9A2NMEW",
+        "WB2PBW88",
+        "S3VSGGAJ",
+        "MJUEWSCS",
+        "DSP3V4G3",
+        "4P2QC8U7",
+        "V8ZCH9W3",
+        "KCJD5E96",
+        "RF52P2X7",
+        "W77W47E4",
+        "49S8T7JE",
+        "C29L68QD",
+        "THSK5JQ3",
+        "UNB3JYNR",
+        "D7J65ZBA",
+        "2XL66PXM",
+        "GEHDQB2X",
+        "5K32AJPL",
+        "4N2J6J96",
+        "KUAQ4BSF",
+        "JD2GLWKC",
+        "NZHBSUBD",
+        "6BB69CEW",
+        "VADSHEM3",
+        "KSYWKLLU",
+        "LZTYZ2GS",
+        "65N8SQDA",
+        "WPLJCZ47",
+        "KH6USDS7",
+        "U59UC2GZ",
+        "CFN7ZAPN",
+        "WFP5KJNU",
+        "PKPUJGPK",
+        "DSBT7EYA",
+        "458S5656",
+        "J72PMU9E",
+        "4E35E3CB",
+        "LCJUN44L",
+        "DGBU9HQ7",
+        "5YQ5HQEW",
+        "TCH7TQQ2"
+      ]
+    },
+    "manifest_sha256": "8e7ba86684ee38cb68b5d2716fc5bf5bda3791cb3a8fe3d54f27634fe7782f2d",
+    "checkpoints": {
+      "effects49k": {
+        "name": "效果49K",
+        "path": "defect_qwen4b_effects_20261130/train/adapter.pt",
+        "sha256": "91de9e297cbd8dcc1e82bf8e55f36ba10eaccd32ecaeca77e59cc08f66ea17af"
+      },
+      "tactical14k": {
+        "name": "战术14K",
+        "path": "defect_qwen4b_tactical_reason_20261201/run/adapter_14336.pt",
+        "sha256": "14ec8224f87b2759f30dc80c5f83048e2661eb92fbc75ff6a3d7ddcab02130b3"
+      }
+    },
+    "decode": "generate_reason_then_score_legal_labels",
+    "reason_token_limit": 64,
+    "common_prompt": "shared effects renderer and direct benchmark chat template",
+    "max_decisions": 2000,
+    "parallel": 16
+  },
+  "models": {
+    "effects49k": {
+      "requested": 50,
+      "completed": 50,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_floor": 18.32,
+      "median_floor": 17.0,
+      "max_floor": 48,
+      "mean_battles_won": 13.54,
+      "incomplete": [],
+      "generated": 11754,
+      "empty_reasons": 0,
+      "reason_token_limits": 9888
+    },
+    "tactical14k": {
+      "requested": 50,
+      "completed": 50,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_floor": 15.1,
+      "median_floor": 14.5,
+      "max_floor": 33,
+      "mean_battles_won": 11.92,
+      "incomplete": [],
+      "generated": 9377,
+      "empty_reasons": 0,
+      "reason_token_limits": 3522
+    }
+  },
+  "against_direct": {
+    "effects49k": {
+      "name": "效果49K",
+      "n": 50,
+      "mean_floor_delta_reason_minus_direct": 0.14,
+      "mean_floor_delta_seed_bootstrap_95": [
+        -3.42,
+        3.7
+      ],
+      "reason_deeper": 22,
+      "direct_deeper": 18,
+      "same_floor": 10,
+      "reason_only_wins": 0,
+      "direct_only_wins": 0
+    },
+    "tactical14k": {
+      "name": "战术14K",
+      "n": 50,
+      "mean_floor_delta_reason_minus_direct": -2.54,
+      "mean_floor_delta_seed_bootstrap_95": [
+        -5.28,
+        0.1
+      ],
+      "reason_deeper": 16,
+      "direct_deeper": 26,
+      "same_floor": 8,
+      "reason_only_wins": 0,
+      "direct_only_wins": 0
+    }
+  },
+  "reason_pair": {
+    "n": 50,
+    "mean_floor_delta_tactical_minus_effects": -3.22,
+    "mean_floor_delta_seed_bootstrap_95": [
+      -5.68,
+      -0.92
+    ],
+    "tactical14k_deeper": 10,
+    "effects49k_deeper": 27,
+    "same_floor": 13,
+    "tactical14k_only_wins": 0,
+    "effects49k_only_wins": 0,
+    "runs": [
+      {
+        "seed": "S9EEG2JU",
+        "effects49k_floor": 33,
+        "tactical14k_floor": 9,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "77SX6H9X",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 8,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "Z5JPJ863",
+        "effects49k_floor": 33,
+        "tactical14k_floor": 24,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "7ZEQ8R8U",
+        "effects49k_floor": 7,
+        "tactical14k_floor": 7,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "54HC227H",
+        "effects49k_floor": 11,
+        "tactical14k_floor": 11,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "2MVJCC9T",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "HBMPXEXF",
+        "effects49k_floor": 12,
+        "tactical14k_floor": 12,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "XTCA3PJ3",
+        "effects49k_floor": 8,
+        "tactical14k_floor": 23,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "WFRKFC5F",
+        "effects49k_floor": 9,
+        "tactical14k_floor": 11,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "K9A2NMEW",
+        "effects49k_floor": 7,
+        "tactical14k_floor": 5,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "WB2PBW88",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 8,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "S3VSGGAJ",
+        "effects49k_floor": 2,
+        "tactical14k_floor": 9,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "MJUEWSCS",
+        "effects49k_floor": 15,
+        "tactical14k_floor": 9,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "DSP3V4G3",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "4P2QC8U7",
+        "effects49k_floor": 48,
+        "tactical14k_floor": 25,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "V8ZCH9W3",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "KCJD5E96",
+        "effects49k_floor": 6,
+        "tactical14k_floor": 8,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "RF52P2X7",
+        "effects49k_floor": 27,
+        "tactical14k_floor": 25,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "W77W47E4",
+        "effects49k_floor": 33,
+        "tactical14k_floor": 30,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "49S8T7JE",
+        "effects49k_floor": 15,
+        "tactical14k_floor": 12,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "C29L68QD",
+        "effects49k_floor": 6,
+        "tactical14k_floor": 6,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "THSK5JQ3",
+        "effects49k_floor": 9,
+        "tactical14k_floor": 9,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "UNB3JYNR",
+        "effects49k_floor": 11,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "D7J65ZBA",
+        "effects49k_floor": 19,
+        "tactical14k_floor": 7,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "2XL66PXM",
+        "effects49k_floor": 25,
+        "tactical14k_floor": 12,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "GEHDQB2X",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 25,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "5K32AJPL",
+        "effects49k_floor": 15,
+        "tactical14k_floor": 14,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "4N2J6J96",
+        "effects49k_floor": 42,
+        "tactical14k_floor": 27,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "KUAQ4BSF",
+        "effects49k_floor": 12,
+        "tactical14k_floor": 8,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "JD2GLWKC",
+        "effects49k_floor": 48,
+        "tactical14k_floor": 11,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "NZHBSUBD",
+        "effects49k_floor": 24,
+        "tactical14k_floor": 25,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "6BB69CEW",
+        "effects49k_floor": 5,
+        "tactical14k_floor": 11,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "VADSHEM3",
+        "effects49k_floor": 22,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "KSYWKLLU",
+        "effects49k_floor": 15,
+        "tactical14k_floor": 9,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "LZTYZ2GS",
+        "effects49k_floor": 11,
+        "tactical14k_floor": 25,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "65N8SQDA",
+        "effects49k_floor": 8,
+        "tactical14k_floor": 6,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "WPLJCZ47",
+        "effects49k_floor": 33,
+        "tactical14k_floor": 33,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "KH6USDS7",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "U59UC2GZ",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 15,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "CFN7ZAPN",
+        "effects49k_floor": 36,
+        "tactical14k_floor": 31,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "WFP5KJNU",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "PKPUJGPK",
+        "effects49k_floor": 24,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "DSBT7EYA",
+        "effects49k_floor": 11,
+        "tactical14k_floor": 8,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "458S5656",
+        "effects49k_floor": 6,
+        "tactical14k_floor": 7,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "J72PMU9E",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 7,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "4E35E3CB",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "LCJUN44L",
+        "effects49k_floor": 25,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "DGBU9HQ7",
+        "effects49k_floor": 22,
+        "tactical14k_floor": 21,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "5YQ5HQEW",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 17,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      },
+      {
+        "seed": "TCH7TQQ2",
+        "effects49k_floor": 17,
+        "tactical14k_floor": 15,
+        "effects49k_win": false,
+        "tactical14k_win": false
+      }
+    ]
+  },
+  "seconds": 10981.6
+}

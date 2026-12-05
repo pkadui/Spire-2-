@@ -1,0 +1,457 @@
+{
+  "rows": 48885,
+  "history": [
+    {
+      "examples": 0,
+      "metrics": {
+        "card_take": {
+          "n": 193,
+          "exact": 132,
+          "equivalent": 132
+        },
+        "overall": {
+          "n": 999,
+          "exact": 426,
+          "equivalent": 449
+        },
+        "macro": {
+          "n": 499,
+          "exact": 246,
+          "equivalent": 249
+        },
+        "shop": {
+          "n": 95,
+          "exact": 30,
+          "equivalent": 30
+        },
+        "play": {
+          "n": 275,
+          "exact": 96,
+          "equivalent": 115
+        },
+        "combat": {
+          "n": 500,
+          "exact": 180,
+          "equivalent": 200
+        },
+        "combat_select": {
+          "n": 80,
+          "exact": 7,
+          "equivalent": 8
+        },
+        "potion": {
+          "n": 45,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "macro_select": {
+          "n": 65,
+          "exact": 7,
+          "equivalent": 10
+        },
+        "rest": {
+          "n": 37,
+          "exact": 24,
+          "equivalent": 24
+        },
+        "end_turn": {
+          "n": 100,
+          "exact": 76,
+          "equivalent": 76
+        },
+        "reward": {
+          "n": 17,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "card_skip": {
+          "n": 32,
+          "exact": 3,
+          "equivalent": 3
+        },
+        "map": {
+          "n": 60,
+          "exact": 33,
+          "equivalent": 33
+        }
+      }
+    },
+    {
+      "examples": 10016,
+      "metrics": {
+        "card_take": {
+          "n": 193,
+          "exact": 154,
+          "equivalent": 154
+        },
+        "overall": {
+          "n": 999,
+          "exact": 604,
+          "equivalent": 628
+        },
+        "macro": {
+          "n": 499,
+          "exact": 327,
+          "equivalent": 340
+        },
+        "shop": {
+          "n": 95,
+          "exact": 47,
+          "equivalent": 47
+        },
+        "play": {
+          "n": 275,
+          "exact": 135,
+          "equivalent": 143
+        },
+        "combat": {
+          "n": 500,
+          "exact": 277,
+          "equivalent": 288
+        },
+        "combat_select": {
+          "n": 80,
+          "exact": 47,
+          "equivalent": 50
+        },
+        "potion": {
+          "n": 45,
+          "exact": 7,
+          "equivalent": 7
+        },
+        "macro_select": {
+          "n": 65,
+          "exact": 34,
+          "equivalent": 47
+        },
+        "rest": {
+          "n": 37,
+          "exact": 24,
+          "equivalent": 24
+        },
+        "end_turn": {
+          "n": 100,
+          "exact": 88,
+          "equivalent": 88
+        },
+        "reward": {
+          "n": 17,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "card_skip": {
+          "n": 32,
+          "exact": 3,
+          "equivalent": 3
+        },
+        "map": {
+          "n": 60,
+          "exact": 48,
+          "equivalent": 48
+        }
+      }
+    },
+    {
+      "examples": 20032,
+      "metrics": {
+        "card_take": {
+          "n": 193,
+          "exact": 151,
+          "equivalent": 151
+        },
+        "overall": {
+          "n": 999,
+          "exact": 612,
+          "equivalent": 642
+        },
+        "macro": {
+          "n": 499,
+          "exact": 328,
+          "equivalent": 345
+        },
+        "shop": {
+          "n": 95,
+          "exact": 50,
+          "equivalent": 50
+        },
+        "play": {
+          "n": 275,
+          "exact": 148,
+          "equivalent": 155
+        },
+        "combat": {
+          "n": 500,
+          "exact": 284,
+          "equivalent": 297
+        },
+        "combat_select": {
+          "n": 80,
+          "exact": 45,
+          "equivalent": 51
+        },
+        "potion": {
+          "n": 45,
+          "exact": 4,
+          "equivalent": 4
+        },
+        "macro_select": {
+          "n": 65,
+          "exact": 29,
+          "equivalent": 46
+        },
+        "rest": {
+          "n": 37,
+          "exact": 18,
+          "equivalent": 18
+        },
+        "end_turn": {
+          "n": 100,
+          "exact": 87,
+          "equivalent": 87
+        },
+        "reward": {
+          "n": 17,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "card_skip": {
+          "n": 32,
+          "exact": 15,
+          "equivalent": 15
+        },
+        "map": {
+          "n": 60,
+          "exact": 48,
+          "equivalent": 48
+        }
+      }
+    },
+    {
+      "examples": 30048,
+      "metrics": {
+        "card_take": {
+          "n": 193,
+          "exact": 156,
+          "equivalent": 156
+        },
+        "overall": {
+          "n": 999,
+          "exact": 641,
+          "equivalent": 664
+        },
+        "macro": {
+          "n": 499,
+          "exact": 345,
+          "equivalent": 359
+        },
+        "shop": {
+          "n": 95,
+          "exact": 50,
+          "equivalent": 50
+        },
+        "play": {
+          "n": 275,
+          "exact": 146,
+          "equivalent": 149
+        },
+        "combat": {
+          "n": 500,
+          "exact": 296,
+          "equivalent": 305
+        },
+        "combat_select": {
+          "n": 80,
+          "exact": 44,
+          "equivalent": 49
+        },
+        "potion": {
+          "n": 45,
+          "exact": 20,
+          "equivalent": 21
+        },
+        "macro_select": {
+          "n": 65,
+          "exact": 37,
+          "equivalent": 51
+        },
+        "rest": {
+          "n": 37,
+          "exact": 30,
+          "equivalent": 30
+        },
+        "end_turn": {
+          "n": 100,
+          "exact": 86,
+          "equivalent": 86
+        },
+        "reward": {
+          "n": 17,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "card_skip": {
+          "n": 32,
+          "exact": 6,
+          "equivalent": 6
+        },
+        "map": {
+          "n": 60,
+          "exact": 49,
+          "equivalent": 49
+        }
+      }
+    },
+    {
+      "examples": 40064,
+      "metrics": {
+        "card_take": {
+          "n": 193,
+          "exact": 156,
+          "equivalent": 156
+        },
+        "overall": {
+          "n": 999,
+          "exact": 656,
+          "equivalent": 688
+        },
+        "macro": {
+          "n": 499,
+          "exact": 355,
+          "equivalent": 375
+        },
+        "shop": {
+          "n": 95,
+          "exact": 52,
+          "equivalent": 52
+        },
+        "play": {
+          "n": 275,
+          "exact": 152,
+          "equivalent": 160
+        },
+        "combat": {
+          "n": 500,
+          "exact": 301,
+          "equivalent": 313
+        },
+        "combat_select": {
+          "n": 80,
+          "exact": 45,
+          "equivalent": 48
+        },
+        "potion": {
+          "n": 45,
+          "exact": 14,
+          "equivalent": 15
+        },
+        "macro_select": {
+          "n": 65,
+          "exact": 32,
+          "equivalent": 52
+        },
+        "rest": {
+          "n": 37,
+          "exact": 30,
+          "equivalent": 30
+        },
+        "end_turn": {
+          "n": 100,
+          "exact": 90,
+          "equivalent": 90
+        },
+        "reward": {
+          "n": 17,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "card_skip": {
+          "n": 32,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "map": {
+          "n": 60,
+          "exact": 51,
+          "equivalent": 51
+        }
+      }
+    },
+    {
+      "examples": 48885,
+      "metrics": {
+        "card_take": {
+          "n": 193,
+          "exact": 160,
+          "equivalent": 160
+        },
+        "overall": {
+          "n": 999,
+          "exact": 661,
+          "equivalent": 695
+        },
+        "macro": {
+          "n": 499,
+          "exact": 360,
+          "equivalent": 379
+        },
+        "shop": {
+          "n": 95,
+          "exact": 52,
+          "equivalent": 52
+        },
+        "play": {
+          "n": 275,
+          "exact": 154,
+          "equivalent": 163
+        },
+        "combat": {
+          "n": 500,
+          "exact": 301,
+          "equivalent": 316
+        },
+        "combat_select": {
+          "n": 80,
+          "exact": 50,
+          "equivalent": 55
+        },
+        "potion": {
+          "n": 45,
+          "exact": 12,
+          "equivalent": 13
+        },
+        "macro_select": {
+          "n": 65,
+          "exact": 35,
+          "equivalent": 54
+        },
+        "rest": {
+          "n": 37,
+          "exact": 31,
+          "equivalent": 31
+        },
+        "end_turn": {
+          "n": 100,
+          "exact": 85,
+          "equivalent": 85
+        },
+        "reward": {
+          "n": 17,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "card_skip": {
+          "n": 32,
+          "exact": 17,
+          "equivalent": 17
+        },
+        "map": {
+          "n": 60,
+          "exact": 48,
+          "equivalent": 48
+        }
+      }
+    }
+  ],
+  "peak_gib": 10.529,
+  "seconds": 14071.89
+}

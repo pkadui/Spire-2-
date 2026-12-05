@@ -1,0 +1,1653 @@
+{
+  "selected_arm": "soft",
+  "rollouts": [
+    {
+      "rollout": 1,
+      "battles": 8,
+      "decisions": 142,
+      "combat_win_rate": 0.5,
+      "complete_battles": 8,
+      "mean_net_hp_loss": 35.125,
+      "update_stats": [
+        {
+          "decisions": 4,
+          "actor_loss": -0.31953155994415283,
+          "value_loss": 0.23614364862442017,
+          "approximate_kl": 5.543231964111328e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.23895263671875,
+          "value_loss": 0.1680288314819336,
+          "approximate_kl": 1.4723336789757013e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.04580134153366089,
+          "value_loss": 0.17380979657173157,
+          "approximate_kl": 4.302710294723511e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.12706893682479858,
+          "value_loss": 0.11147139221429825,
+          "approximate_kl": 2.2353779058903456e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.0790301114320755,
+          "value_loss": 0.10766367614269257,
+          "approximate_kl": 1.5947589417919517e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.44642317295074463,
+          "value_loss": 0.06028693914413452,
+          "approximate_kl": 4.082918167114258e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5822223424911499,
+          "value_loss": 0.023477062582969666,
+          "approximate_kl": 6.601214408874512e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.1272374540567398,
+          "value_loss": 0.1884307861328125,
+          "approximate_kl": 2.476881491020322e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5358046889305115,
+          "value_loss": 0.03370790183544159,
+          "approximate_kl": 1.7642974853515625e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.1647362858057022,
+          "value_loss": 0.1967683583498001,
+          "approximate_kl": 2.2456079022958875e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.36760833859443665,
+          "value_loss": 0.08116639405488968,
+          "approximate_kl": 1.008063554763794e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.7990082502365112,
+          "value_loss": 0.3269214332103729,
+          "approximate_kl": 1.3485550880432129e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2885885238647461,
+          "value_loss": 0.21541544795036316,
+          "approximate_kl": 2.134358510375023e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.3406603932380676,
+          "value_loss": 0.08963348716497421,
+          "approximate_kl": 8.307397365570068e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6705595254898071,
+          "value_loss": 0.22524325549602509,
+          "approximate_kl": 6.884336471557617e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.42383643984794617,
+          "value_loss": 0.06392695009708405,
+          "approximate_kl": 1.6987323760986328e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.0023752450942993164,
+          "value_loss": 0.10691235959529877,
+          "approximate_kl": 3.769993782043457e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.10372105985879898,
+          "value_loss": 0.15077336132526398,
+          "approximate_kl": 1.7881393432617188e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.13526231050491333,
+          "value_loss": 0.18561439216136932,
+          "approximate_kl": 1.576088834553957e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.8520969152450562,
+          "value_loss": 0.27118855714797974,
+          "approximate_kl": 1.3262033462524414e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.8291397094726562,
+          "value_loss": 0.18803910911083221,
+          "approximate_kl": 9.268522262573242e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.2772133946418762,
+          "value_loss": 0.1154845580458641,
+          "approximate_kl": 3.244727849960327e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.04567117989063263,
+          "value_loss": 0.08224964141845703,
+          "approximate_kl": 2.902233973145485e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8388080596923828,
+          "value_loss": 0.0627450942993164,
+          "approximate_kl": 1.5228986740112305e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.07101532816886902,
+          "value_loss": 0.08293807506561279,
+          "approximate_kl": 7.674098014831543e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5552140474319458,
+          "value_loss": 0.28196823596954346,
+          "approximate_kl": 4.932284355163574e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.04139485955238342,
+          "value_loss": 0.09298103302717209,
+          "approximate_kl": 5.602836608886719e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.16245771944522858,
+          "value_loss": 0.15563973784446716,
+          "approximate_kl": 5.662441253662109e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2649935781955719,
+          "value_loss": 0.16375188529491425,
+          "approximate_kl": 2.1417508833110332e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5149935483932495,
+          "value_loss": 0.06861814856529236,
+          "approximate_kl": 3.7997961044311523e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.23932169377803802,
+          "value_loss": 0.13767436146736145,
+          "approximate_kl": 6.281712558120489e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.18372583389282227,
+          "value_loss": 0.15169470012187958,
+          "approximate_kl": 1.8518767319619656e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5487736463546753,
+          "value_loss": 0.07392500340938568,
+          "approximate_kl": 4.239380359649658e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.10042905807495117,
+          "value_loss": 0.10593898594379425,
+          "approximate_kl": 7.632916094735265e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.3419841527938843,
+          "value_loss": 0.10714135318994522,
+          "approximate_kl": 1.1011958122253418e-05
+        },
+        {
+          "decisions": 2,
+          "actor_loss": -0.43048831820487976,
+          "value_loss": 0.20891690254211426,
+          "approximate_kl": 4.649162292480469e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -1.0372002124786377,
+          "value_loss": 0.17281997203826904,
+          "approximate_kl": 2.296917955391109e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5295581221580505,
+          "value_loss": 0.15299300849437714,
+          "approximate_kl": 2.123415470123291e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.42567622661590576,
+          "value_loss": 0.0919601246714592,
+          "approximate_kl": 4.6193599700927734e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5783340930938721,
+          "value_loss": 0.121458500623703,
+          "approximate_kl": 8.081551641225815e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.047097861766815186,
+          "value_loss": 0.11395011842250824,
+          "approximate_kl": 1.6442209016531706e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8366347551345825,
+          "value_loss": 0.10607242584228516,
+          "approximate_kl": 6.511807441711426e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.18995068967342377,
+          "value_loss": 0.12433101236820221,
+          "approximate_kl": 2.4884939193725586e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8361012935638428,
+          "value_loss": 0.10513496398925781,
+          "approximate_kl": 1.5109777450561523e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.005211949348449707,
+          "value_loss": 0.08268555253744125,
+          "approximate_kl": 1.0754709364846349e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2402735948562622,
+          "value_loss": 0.1467122882604599,
+          "approximate_kl": 1.043081283569336e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.07617425918579102,
+          "value_loss": 0.14735564589500427,
+          "approximate_kl": 3.3610849641263485e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5160408616065979,
+          "value_loss": 0.23413175344467163,
+          "approximate_kl": 9.57399606704712e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.45069554448127747,
+          "value_loss": 0.09434004127979279,
+          "approximate_kl": 2.5141984224319458e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.3422930836677551,
+          "value_loss": 0.10995037853717804,
+          "approximate_kl": 1.862645149230957e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5137304663658142,
+          "value_loss": 0.08138499408960342,
+          "approximate_kl": 3.4496188163757324e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.10811686515808105,
+          "value_loss": 0.038194045424461365,
+          "approximate_kl": 7.748603820800781e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.36490505933761597,
+          "value_loss": 0.10713821649551392,
+          "approximate_kl": 5.901604890823364e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.02005515992641449,
+          "value_loss": 0.08613564819097519,
+          "approximate_kl": 1.535564661026001e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.05654832720756531,
+          "value_loss": 0.06862525641918182,
+          "approximate_kl": 5.3450494306162e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5317513942718506,
+          "value_loss": 0.07131753116846085,
+          "approximate_kl": 6.303191184997559e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.11994558572769165,
+          "value_loss": 0.19054222106933594,
+          "approximate_kl": 8.725561201572418e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.023199617862701416,
+          "value_loss": 0.08059698343276978,
+          "approximate_kl": 8.691102266311646e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8331431150436401,
+          "value_loss": 0.08222293853759766,
+          "approximate_kl": 1.985207200050354e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.45612257719039917,
+          "value_loss": 0.1150890588760376,
+          "approximate_kl": 2.7835369110107422e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.8996606469154358,
+          "value_loss": 0.23180879652500153,
+          "approximate_kl": 1.274794340133667e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2134607583284378,
+          "value_loss": 0.056416988372802734,
+          "approximate_kl": 1.0677322279661894e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.30758601427078247,
+          "value_loss": 0.1043141633272171,
+          "approximate_kl": 1.7285346984863281e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.3279345631599426,
+          "value_loss": 0.17214587330818176,
+          "approximate_kl": 1.531839370727539e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.8082396388053894,
+          "value_loss": 0.21975131332874298,
+          "approximate_kl": 5.2492570830509067e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5969255566596985,
+          "value_loss": 0.12751615047454834,
+          "approximate_kl": 5.360401701182127e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.11977347731590271,
+          "value_loss": 0.1724414825439453,
+          "approximate_kl": 4.213594365864992e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6661022305488586,
+          "value_loss": 0.17889347672462463,
+          "approximate_kl": 1.6362464521080256e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5791590213775635,
+          "value_loss": 0.05492156371474266,
+          "approximate_kl": 3.4689903259277344e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8395683765411377,
+          "value_loss": 0.07216072082519531,
+          "approximate_kl": 6.303191184997559e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.421999454498291,
+          "value_loss": 0.08171574026346207,
+          "approximate_kl": 7.42098200134933e-06
+        },
+        {
+          "decisions": 2,
+          "actor_loss": -0.6710548996925354,
+          "value_loss": 0.09223335981369019,
+          "approximate_kl": 3.0338764190673828e-05
+        }
+      ]
+    },
+    {
+      "rollout": 2,
+      "battles": 8,
+      "decisions": 126,
+      "combat_win_rate": 0.625,
+      "complete_battles": 8,
+      "mean_net_hp_loss": 35,
+      "update_stats": [
+        {
+          "decisions": 4,
+          "actor_loss": -0.8920583724975586,
+          "value_loss": 0.3239706754684448,
+          "approximate_kl": 3.591179847717285e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.4956241846084595,
+          "value_loss": 0.167655810713768,
+          "approximate_kl": 5.647540092468262e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.008991599082946777,
+          "value_loss": 0.1635785549879074,
+          "approximate_kl": 3.6656856536865234e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.909993052482605,
+          "value_loss": 0.32625001668930054,
+          "approximate_kl": 7.264316082000732e-08
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5601665377616882,
+          "value_loss": 0.13894520699977875,
+          "approximate_kl": 8.970499038696289e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.7872986793518066,
+          "value_loss": 0.26024359464645386,
+          "approximate_kl": 8.255243301391602e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 1.0864571332931519,
+          "value_loss": 0.05935551971197128,
+          "approximate_kl": 1.3297249097377062e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.32947808504104614,
+          "value_loss": 0.18894723057746887,
+          "approximate_kl": 3.5762786865234375e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.17845427989959717,
+          "value_loss": 0.17807504534721375,
+          "approximate_kl": 1.080334186553955e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.09905025362968445,
+          "value_loss": 0.10364780575037003,
+          "approximate_kl": 1.6987323760986328e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6453160047531128,
+          "value_loss": 0.18905001878738403,
+          "approximate_kl": 4.388391971588135e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.09447699785232544,
+          "value_loss": 0.20867294073104858,
+          "approximate_kl": 5.558133125305176e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.4841284155845642,
+          "value_loss": 0.0905638039112091,
+          "approximate_kl": 0.00040721267578192055
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6016639471054077,
+          "value_loss": 0.1976180076599121,
+          "approximate_kl": 6.809830665588379e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.1022343635559082,
+          "value_loss": 0.1957770586013794,
+          "approximate_kl": 4.820525646209717e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.08677870035171509,
+          "value_loss": 0.11103380471467972,
+          "approximate_kl": 1.5050172805786133e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.11026819795370102,
+          "value_loss": 0.09923852235078812,
+          "approximate_kl": 9.085284546017647e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.09182760119438171,
+          "value_loss": 0.10808080434799194,
+          "approximate_kl": 9.14779957383871e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.4238077998161316,
+          "value_loss": 0.13519984483718872,
+          "approximate_kl": 6.100890459492803e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.23017384111881256,
+          "value_loss": 0.13495096564292908,
+          "approximate_kl": 1.8328428268432617e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.4928341507911682,
+          "value_loss": 0.07871383428573608,
+          "approximate_kl": 1.004338264465332e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.26103460788726807,
+          "value_loss": 0.1466982364654541,
+          "approximate_kl": 9.090668754652143e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.9573543071746826,
+          "value_loss": 0.1044708788394928,
+          "approximate_kl": 0.00014138815458863974
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.14777922630310059,
+          "value_loss": 0.11972532421350479,
+          "approximate_kl": 9.834766387939453e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.4058929979801178,
+          "value_loss": 0.11504694819450378,
+          "approximate_kl": 4.306435585021973e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.0965287983417511,
+          "value_loss": 0.0613478422164917,
+          "approximate_kl": 2.5410554371774197e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5311925411224365,
+          "value_loss": 0.11512342095375061,
+          "approximate_kl": 9.438395500183105e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.18770429491996765,
+          "value_loss": 0.042453549802303314,
+          "approximate_kl": 3.3974647521972656e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.4566631019115448,
+          "value_loss": 0.07758292555809021,
+          "approximate_kl": 6.705522537231445e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.31126731634140015,
+          "value_loss": 0.049227453768253326,
+          "approximate_kl": 1.737847924232483e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5611860752105713,
+          "value_loss": 0.09259619563817978,
+          "approximate_kl": 8.900463581085205e-05
+        },
+        {
+          "decisions": 2,
+          "actor_loss": 1.368835210800171,
+          "value_loss": 0.15376655757427216,
+          "approximate_kl": 4.018540494143963e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.4878086447715759,
+          "value_loss": 0.14123140275478363,
+          "approximate_kl": 8.269571117125452e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.06546267867088318,
+          "value_loss": 0.12490637600421906,
+          "approximate_kl": 4.2652536649256945e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.14763619005680084,
+          "value_loss": 0.06594166159629822,
+          "approximate_kl": 4.395842552185059e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.13631847500801086,
+          "value_loss": 0.07495107501745224,
+          "approximate_kl": 2.4139881134033203e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.035384804010391235,
+          "value_loss": 0.10652177035808563,
+          "approximate_kl": 2.6524066925048828e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5664554834365845,
+          "value_loss": 0.10344655811786652,
+          "approximate_kl": 3.541767364367843e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.21303781867027283,
+          "value_loss": 0.12101700901985168,
+          "approximate_kl": 2.698157913982868e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.24759455025196075,
+          "value_loss": 0.17027151584625244,
+          "approximate_kl": 3.5259872674942017e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.9049012660980225,
+          "value_loss": 0.12249308079481125,
+          "approximate_kl": 0.0003333538770675659
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5217748880386353,
+          "value_loss": 0.09806622564792633,
+          "approximate_kl": 3.705918788909912e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.8171566724777222,
+          "value_loss": 0.11775857210159302,
+          "approximate_kl": 4.009110853075981e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.788844645023346,
+          "value_loss": 0.11201128363609314,
+          "approximate_kl": 1.73805165104568e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.6884549856185913,
+          "value_loss": 0.16848725080490112,
+          "approximate_kl": 1.0676681995391846e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.3593127429485321,
+          "value_loss": 0.15478083491325378,
+          "approximate_kl": 6.83218240737915e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.2181377112865448,
+          "value_loss": 0.11493928730487823,
+          "approximate_kl": 3.750622272491455e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.21865524351596832,
+          "value_loss": 0.12193234264850616,
+          "approximate_kl": 4.9561262130737305e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.09692354500293732,
+          "value_loss": 0.11417456716299057,
+          "approximate_kl": 5.1319366320967674e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.9595943689346313,
+          "value_loss": 0.12312176078557968,
+          "approximate_kl": 1.0559364454820752e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.06606708467006683,
+          "value_loss": 0.09492523968219757,
+          "approximate_kl": 1.3694167137145996e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.008357018232345581,
+          "value_loss": 0.11011124402284622,
+          "approximate_kl": 2.8669805033132434e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.4324098229408264,
+          "value_loss": 0.07615542411804199,
+          "approximate_kl": 3.776740049943328e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2864466905593872,
+          "value_loss": 0.02423959970474243,
+          "approximate_kl": 2.86102294921875e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.1344495415687561,
+          "value_loss": 0.06561101227998734,
+          "approximate_kl": 1.0102987289428711e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.05163589119911194,
+          "value_loss": 0.121946781873703,
+          "approximate_kl": 0.0007770806550979614
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.14864031970500946,
+          "value_loss": 0.10321378707885742,
+          "approximate_kl": 3.318535163998604e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6468908786773682,
+          "value_loss": 0.05549204722046852,
+          "approximate_kl": 3.221631050109863e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.39394015073776245,
+          "value_loss": 0.16029271483421326,
+          "approximate_kl": 2.8771173674613237e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.09798189997673035,
+          "value_loss": 0.07943227142095566,
+          "approximate_kl": 1.7270445823669434e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.673616886138916,
+          "value_loss": 0.0765448734164238,
+          "approximate_kl": 4.246830940246582e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.14088281989097595,
+          "value_loss": 0.005411242134869099,
+          "approximate_kl": 0.0002538710832595825
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2668538987636566,
+          "value_loss": 0.09188659489154816,
+          "approximate_kl": 8.061528205871582e-05
+        },
+        {
+          "decisions": 2,
+          "actor_loss": 0.6497123837471008,
+          "value_loss": 0.10833021253347397,
+          "approximate_kl": 9.238719940185547e-06
+        }
+      ]
+    },
+    {
+      "rollout": 3,
+      "battles": 8,
+      "decisions": 133,
+      "combat_win_rate": 0.625,
+      "complete_battles": 8,
+      "mean_net_hp_loss": 31.5,
+      "update_stats": [
+        {
+          "decisions": 4,
+          "actor_loss": -1.2268435955047607,
+          "value_loss": 0.15347707271575928,
+          "approximate_kl": 3.8449070416390896e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8058918714523315,
+          "value_loss": 0.13687938451766968,
+          "approximate_kl": -7.450580596923828e-09
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.02005442976951599,
+          "value_loss": 0.08901728689670563,
+          "approximate_kl": 2.0075240172445774e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.7781760692596436,
+          "value_loss": 0.07754595577716827,
+          "approximate_kl": 1.702312147244811e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.256527304649353,
+          "value_loss": 0.0771334320306778,
+          "approximate_kl": 1.2546777725219727e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.01959402859210968,
+          "value_loss": 0.12103171646595001,
+          "approximate_kl": 5.307025276124477e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.11196934431791306,
+          "value_loss": 0.0850350633263588,
+          "approximate_kl": 7.4356794357299805e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5555456876754761,
+          "value_loss": 0.07877223193645477,
+          "approximate_kl": 2.0341831259429455e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6862759590148926,
+          "value_loss": 0.05304139107465744,
+          "approximate_kl": 3.874301910400391e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.36095377802848816,
+          "value_loss": 0.159121572971344,
+          "approximate_kl": 9.149312973022461e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.20092758536338806,
+          "value_loss": 0.06959235668182373,
+          "approximate_kl": 5.933979991823435e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.09288156032562256,
+          "value_loss": 0.11335879564285278,
+          "approximate_kl": 6.854534149169922e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.3560359477996826,
+          "value_loss": 0.0947311744093895,
+          "approximate_kl": 2.3578759282827377e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.04444262385368347,
+          "value_loss": 0.06626899540424347,
+          "approximate_kl": 2.4957989808171988e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5477434992790222,
+          "value_loss": 0.12477199733257294,
+          "approximate_kl": 5.319714546203613e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.3320837616920471,
+          "value_loss": 0.0807933434844017,
+          "approximate_kl": 1.1786818504333496e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5022258162498474,
+          "value_loss": 0.10483713448047638,
+          "approximate_kl": 3.8467347621917725e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.09140270948410034,
+          "value_loss": 0.17904824018478394,
+          "approximate_kl": 5.02169132232666e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5281256437301636,
+          "value_loss": 0.06941846013069153,
+          "approximate_kl": 9.909272193908691e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.7697714567184448,
+          "value_loss": 0.1417211890220642,
+          "approximate_kl": 2.6086345314979553e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.257434606552124,
+          "value_loss": 0.07171830534934998,
+          "approximate_kl": 3.546476364135742e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.4717634320259094,
+          "value_loss": 0.1604052633047104,
+          "approximate_kl": 1.115200575441122e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.12348201870918274,
+          "value_loss": 0.09512372314929962,
+          "approximate_kl": 5.727633833885193e-08
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5887073874473572,
+          "value_loss": 0.09095023572444916,
+          "approximate_kl": 1.2025237083435059e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.9260638356208801,
+          "value_loss": 0.08049340546131134,
+          "approximate_kl": 3.471970558166504e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.37834683060646057,
+          "value_loss": 0.12733006477355957,
+          "approximate_kl": 8.865317795425653e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.795708417892456,
+          "value_loss": 0.07716583460569382,
+          "approximate_kl": 1.4297547750175e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.0033446550369262695,
+          "value_loss": 0.10051310062408447,
+          "approximate_kl": 1.996755599975586e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.18932554125785828,
+          "value_loss": 0.10806962847709656,
+          "approximate_kl": 2.5592977181077003e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.35802650451660156,
+          "value_loss": 0.1232725977897644,
+          "approximate_kl": 4.6193599700927734e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 1.1200675964355469,
+          "value_loss": 0.16496117413043976,
+          "approximate_kl": 1.2487173080444336e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.3259011507034302,
+          "value_loss": 0.04726273566484451,
+          "approximate_kl": 3.8124271668493748e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.7070032358169556,
+          "value_loss": 0.1935204118490219,
+          "approximate_kl": 4.470348358154297e-06
+        },
+        {
+          "decisions": 1,
+          "actor_loss": 0.9470915794372559,
+          "value_loss": 0.11198965460062027,
+          "approximate_kl": 1.1920928955078125e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.21232548356056213,
+          "value_loss": 0.13733813166618347,
+          "approximate_kl": 2.7584610506892204e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.08069121837615967,
+          "value_loss": 0.10859649628400803,
+          "approximate_kl": 8.299946784973145e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.13054613769054413,
+          "value_loss": 0.07702872157096863,
+          "approximate_kl": 3.7983409129083157e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.337349534034729,
+          "value_loss": 0.06765466928482056,
+          "approximate_kl": 1.2490490917116404e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.4815974235534668,
+          "value_loss": 0.11805810034275055,
+          "approximate_kl": 4.129658918827772e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.3030989170074463,
+          "value_loss": 0.04854630306363106,
+          "approximate_kl": 1.1339783668518066e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8603091239929199,
+          "value_loss": 0.13961710035800934,
+          "approximate_kl": 2.9355287551879883e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.36024749279022217,
+          "value_loss": 0.09366355836391449,
+          "approximate_kl": 1.1354684829711914e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5729736089706421,
+          "value_loss": 0.11608300358057022,
+          "approximate_kl": 6.530433893203735e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.6648017168045044,
+          "value_loss": 0.11811985820531845,
+          "approximate_kl": 1.0954681783914566e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.48474887013435364,
+          "value_loss": 0.10857465118169785,
+          "approximate_kl": 7.492344593629241e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.2744637727737427,
+          "value_loss": 0.0869208425283432,
+          "approximate_kl": 2.073473297059536e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.10824732482433319,
+          "value_loss": 0.11859558522701263,
+          "approximate_kl": 2.41696834564209e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.5198431015014648,
+          "value_loss": 0.08223836869001389,
+          "approximate_kl": 1.979060471057892e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.12881332635879517,
+          "value_loss": 0.040738411247730255,
+          "approximate_kl": 1.0315096005797386e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.034802839159965515,
+          "value_loss": 0.038734421133995056,
+          "approximate_kl": 2.6032328605651855e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.6683750748634338,
+          "value_loss": 0.10229042172431946,
+          "approximate_kl": 1.3736425898969173e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.30121147632598877,
+          "value_loss": 0.09523847699165344,
+          "approximate_kl": 2.7418136596679688e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.24338170886039734,
+          "value_loss": 0.060962531715631485,
+          "approximate_kl": 3.1106173992156982e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.05372929573059082,
+          "value_loss": 0.14336279034614563,
+          "approximate_kl": 4.5746564865112305e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.8072955012321472,
+          "value_loss": 0.06908932328224182,
+          "approximate_kl": 7.167400326579809e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.0734587162733078,
+          "value_loss": 0.09032042324542999,
+          "approximate_kl": 3.515771823003888e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.674735426902771,
+          "value_loss": 0.0995228961110115,
+          "approximate_kl": 1.5813158825039864e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.01160210371017456,
+          "value_loss": 0.2166977822780609,
+          "approximate_kl": 1.8849968910217285e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.7094542384147644,
+          "value_loss": 0.11971645802259445,
+          "approximate_kl": 8.240342140197754e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.010510802268981934,
+          "value_loss": 0.15161539614200592,
+          "approximate_kl": 2.8401613235473633e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 1.1144728660583496,
+          "value_loss": 0.14366251230239868,
+          "approximate_kl": 1.756299752742052e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.9452732801437378,
+          "value_loss": 0.18515698611736298,
+          "approximate_kl": 4.604458808898926e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.8998166918754578,
+          "value_loss": 0.07969081401824951,
+          "approximate_kl": 1.2978911399841309e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.28086838126182556,
+          "value_loss": 0.0726153552532196,
+          "approximate_kl": 1.6093254089355469e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.33594393730163574,
+          "value_loss": 0.07140563428401947,
+          "approximate_kl": 1.6536156181246042e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.03705431520938873,
+          "value_loss": 0.06233306601643562,
+          "approximate_kl": 2.3856409825384617e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.11893638968467712,
+          "value_loss": 0.19221138954162598,
+          "approximate_kl": 2.919055987149477e-06
+        },
+        {
+          "decisions": 1,
+          "actor_loss": -1.0765190124511719,
+          "value_loss": 0.10870440304279327,
+          "approximate_kl": -2.7008354663848877e-08
+        }
+      ]
+    },
+    {
+      "rollout": 4,
+      "battles": 8,
+      "decisions": 127,
+      "combat_win_rate": 0.875,
+      "complete_battles": 8,
+      "mean_net_hp_loss": 24,
+      "update_stats": [
+        {
+          "decisions": 4,
+          "actor_loss": 0.10035695135593414,
+          "value_loss": 0.037912748754024506,
+          "approximate_kl": 7.033348083496094e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2008495330810547,
+          "value_loss": 0.07582610100507736,
+          "approximate_kl": 9.67530650086701e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5696821212768555,
+          "value_loss": 0.13748469948768616,
+          "approximate_kl": 1.9073486328125e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6187285780906677,
+          "value_loss": 0.13293559849262238,
+          "approximate_kl": 1.4156103134155273e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.16067233681678772,
+          "value_loss": 0.06187539920210838,
+          "approximate_kl": 3.203749656677246e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.06919246166944504,
+          "value_loss": 0.04899081587791443,
+          "approximate_kl": 1.532374881207943e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.1141861230134964,
+          "value_loss": 0.03246911242604256,
+          "approximate_kl": 7.897615432739258e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.16496393084526062,
+          "value_loss": 0.05678218603134155,
+          "approximate_kl": 3.948807716369629e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.27249282598495483,
+          "value_loss": 0.06736493110656738,
+          "approximate_kl": 1.59254705067724e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.45257481932640076,
+          "value_loss": 0.07494613528251648,
+          "approximate_kl": 2.1010637283325195e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.30989521741867065,
+          "value_loss": 0.11472506821155548,
+          "approximate_kl": 1.4723045751452446e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.6485023498535156,
+          "value_loss": 0.08235948532819748,
+          "approximate_kl": 4.172325134277344e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.1764654517173767,
+          "value_loss": 0.042067065834999084,
+          "approximate_kl": 1.2367963790893555e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.08486875891685486,
+          "value_loss": 0.05011209845542908,
+          "approximate_kl": 1.2546952348202467e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 1.0332591533660889,
+          "value_loss": 0.09738127142190933,
+          "approximate_kl": 7.852911949157715e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.4606764018535614,
+          "value_loss": 0.005201670341193676,
+          "approximate_kl": 1.1611031368374825e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.7486876845359802,
+          "value_loss": 0.10168976336717606,
+          "approximate_kl": 8.67992639541626e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.3023303151130676,
+          "value_loss": 0.050523724406957626,
+          "approximate_kl": 2.971821231767535e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.2555409371852875,
+          "value_loss": 0.03477152809500694,
+          "approximate_kl": 1.1846423149108887e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.654914379119873,
+          "value_loss": 0.05653691664338112,
+          "approximate_kl": 1.043081283569336e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.31667816638946533,
+          "value_loss": 0.010423632338643074,
+          "approximate_kl": 7.450580596923828e-07
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.17195332050323486,
+          "value_loss": 0.018300943076610565,
+          "approximate_kl": 1.3814191333949566e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8043237924575806,
+          "value_loss": 0.1073150783777237,
+          "approximate_kl": 9.521842002868652e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.5694398880004883,
+          "value_loss": 0.043732546269893646,
+          "approximate_kl": 0.0002189725637435913
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.20043981075286865,
+          "value_loss": 0.016423076391220093,
+          "approximate_kl": 4.836707375943661e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.06936435401439667,
+          "value_loss": 0.0124504454433918,
+          "approximate_kl": 1.5162717318162322e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.798048734664917,
+          "value_loss": 0.145104318857193,
+          "approximate_kl": 3.0520750442519784e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.03639824688434601,
+          "value_loss": 0.009385529905557632,
+          "approximate_kl": 1.1881580576300621e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.05286163091659546,
+          "value_loss": 0.016564711928367615,
+          "approximate_kl": 4.544854164123535e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.938834547996521,
+          "value_loss": 0.11664845049381256,
+          "approximate_kl": 9.806652087718248e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.2815026044845581,
+          "value_loss": 0.13061849772930145,
+          "approximate_kl": 2.999295247718692e-06
+        },
+        {
+          "decisions": 3,
+          "actor_loss": -0.2490137815475464,
+          "value_loss": 0.009711101651191711,
+          "approximate_kl": 1.0172526344831567e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.21374034881591797,
+          "value_loss": 0.017140066251158714,
+          "approximate_kl": 1.596644870005548e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.16806040704250336,
+          "value_loss": 0.008472476154565811,
+          "approximate_kl": 7.227063179016113e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.23423178493976593,
+          "value_loss": 0.010608742013573647,
+          "approximate_kl": 6.020069122314453e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.029596252366900444,
+          "value_loss": 0.01630306802690029,
+          "approximate_kl": 1.3515353202819824e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.06196896731853485,
+          "value_loss": 0.002457894617691636,
+          "approximate_kl": 6.636022590100765e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.10276888310909271,
+          "value_loss": 0.015553804114460945,
+          "approximate_kl": 3.196299076080322e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.49332118034362793,
+          "value_loss": 0.12400169670581818,
+          "approximate_kl": 9.331124601885676e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.9325594902038574,
+          "value_loss": 0.02341228350996971,
+          "approximate_kl": 1.940131187438965e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.012159213423728943,
+          "value_loss": 0.013504007831215858,
+          "approximate_kl": 2.089394547510892e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.023305896669626236,
+          "value_loss": 0.003070905338972807,
+          "approximate_kl": 6.996880983933806e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.7831437587738037,
+          "value_loss": 0.1357351541519165,
+          "approximate_kl": 3.903135075233877e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.053814396262168884,
+          "value_loss": 0.028317036107182503,
+          "approximate_kl": 1.6286969184875488e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.1796521246433258,
+          "value_loss": 0.02338527701795101,
+          "approximate_kl": 5.821883678436279e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.23441419005393982,
+          "value_loss": 0.01712718978524208,
+          "approximate_kl": 5.566631443798542e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.4638828933238983,
+          "value_loss": 0.011200460605323315,
+          "approximate_kl": 2.0831823348999023e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.2279151976108551,
+          "value_loss": 0.17690126597881317,
+          "approximate_kl": 2.6455672923475504e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.20723024010658264,
+          "value_loss": 0.005391193553805351,
+          "approximate_kl": 3.2633543014526367e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.057344257831573486,
+          "value_loss": 0.008419735357165337,
+          "approximate_kl": 1.4320830814540386e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.022882699966430664,
+          "value_loss": 0.009450799785554409,
+          "approximate_kl": 1.4171004295349121e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.06230610981583595,
+          "value_loss": 0.011629857122898102,
+          "approximate_kl": 9.214491001330316e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.1508234739303589,
+          "value_loss": 0.006846119184046984,
+          "approximate_kl": 1.4689547242596745e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.8841326236724854,
+          "value_loss": 0.14320489764213562,
+          "approximate_kl": 9.352312190458179e-06
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.40995582938194275,
+          "value_loss": 0.013460209593176842,
+          "approximate_kl": 1.8560676835477352e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.6715677976608276,
+          "value_loss": 0.11539460718631744,
+          "approximate_kl": 1.3783574104309082e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.10043054819107056,
+          "value_loss": 0.010949191637337208,
+          "approximate_kl": 4.884600639343262e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.7563266754150391,
+          "value_loss": 0.029184959828853607,
+          "approximate_kl": 2.804852556437254e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.3575400114059448,
+          "value_loss": 0.006993545219302177,
+          "approximate_kl": 6.158649921417236e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.34424176812171936,
+          "value_loss": 0.12161355465650558,
+          "approximate_kl": 4.8607587814331055e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.18344271183013916,
+          "value_loss": 0.0131827462464571,
+          "approximate_kl": 4.081055521965027e-05
+        },
+        {
+          "decisions": 4,
+          "actor_loss": -0.3619086742401123,
+          "value_loss": 0.015247924253344536,
+          "approximate_kl": 0.00010351836681365967
+        },
+        {
+          "decisions": 4,
+          "actor_loss": 0.41976428031921387,
+          "value_loss": 0.13873229920864105,
+          "approximate_kl": 2.407282590866089e-05
+        },
+        {
+          "decisions": 3,
+          "actor_loss": -0.30457383394241333,
+          "value_loss": 0.013849042356014252,
+          "approximate_kl": 9.735425919643603e-06
+        }
+      ]
+    }
+  ]
+}

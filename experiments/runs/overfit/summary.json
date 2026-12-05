@@ -1,0 +1,131 @@
+{
+  "best_step": 60,
+  "best_dev_target_ce": 10.919721111426213,
+  "selected_on": "train_accuracy",
+  "objective": "gold_distribution",
+  "metrics_by_split": {
+    "dev": {
+      "questions": 16,
+      "objective": "gold_distribution",
+      "eligible_questions": 16,
+      "action_accuracy": 0.0625,
+      "action_ce": 10.919721111426213,
+      "target_ce": 10.919721111426213,
+      "target_kl": 10.919721111426213,
+      "target_tv": 0.936241832831456,
+      "by_target_kind": {
+        "deterministic_truth": {
+          "n": 16,
+          "ce": 10.919721111426213,
+          "kl": 10.919721111426213,
+          "tv": 0.936241832831456
+        }
+      },
+      "independent_targets": {
+        "teacher": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        },
+        "gold_distribution": {
+          "n": 16,
+          "ce": 10.919721111426213,
+          "kl": 10.919721111426213,
+          "tv": 0.936241832831456
+        },
+        "observed_outcome": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        }
+      },
+      "note": "question-mean distribution recovery; policy targets and reference argmax labels are not observed outcomes"
+    },
+    "test": {
+      "questions": 16,
+      "objective": "gold_distribution",
+      "eligible_questions": 16,
+      "action_accuracy": 0.4375,
+      "action_ce": 4.161294423740114,
+      "target_ce": 4.161294423740114,
+      "target_kl": 4.161294423740114,
+      "target_tv": 0.5810706781921229,
+      "by_target_kind": {
+        "deterministic_truth": {
+          "n": 16,
+          "ce": 4.161294423740114,
+          "kl": 4.161294423740114,
+          "tv": 0.5810706781921229
+        }
+      },
+      "independent_targets": {
+        "teacher": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        },
+        "gold_distribution": {
+          "n": 16,
+          "ce": 4.161294423740114,
+          "kl": 4.161294423740114,
+          "tv": 0.5810706781921229
+        },
+        "observed_outcome": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        }
+      },
+      "note": "question-mean distribution recovery; policy targets and reference argmax labels are not observed outcomes"
+    },
+    "train": {
+      "questions": 32,
+      "objective": "gold_distribution",
+      "eligible_questions": 32,
+      "action_accuracy": 1.0,
+      "action_ce": 4.660562112992041e-05,
+      "target_ce": 4.660562112992041e-05,
+      "target_kl": 4.660562112992041e-05,
+      "target_tv": 4.659829804797285e-05,
+      "by_target_kind": {
+        "deterministic_truth": {
+          "n": 32,
+          "ce": 4.660562112992041e-05,
+          "kl": 4.660562112992041e-05,
+          "tv": 4.659829804797285e-05
+        }
+      },
+      "independent_targets": {
+        "teacher": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        },
+        "gold_distribution": {
+          "n": 32,
+          "ce": 4.660562112992041e-05,
+          "kl": 4.660562112992041e-05,
+          "tv": 4.659829804797285e-05
+        },
+        "observed_outcome": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        }
+      },
+      "note": "question-mean distribution recovery; policy targets and reference argmax labels are not observed outcomes"
+    }
+  },
+  "temperature": 1.0,
+  "temperature_fitted": false,
+  "training_seconds": 163.6105898525566,
+  "optimization_seconds": 102.7580495569855,
+  "decisions_per_optimization_second": 4.671166901954589,
+  "max_gpu_allocated_gb": 11.97919488
+}

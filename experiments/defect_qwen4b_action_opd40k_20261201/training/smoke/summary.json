@@ -1,0 +1,316 @@
+{
+  "seen": 16,
+  "baseline": {
+    "seen": 0,
+    "checkpoint": "defect_qwen4b_effects_20261130/train/adapter.pt",
+    "metrics": {
+      "overall": {
+        "n": 24,
+        "exact": 13,
+        "equivalent": 15
+      },
+      "card_take": {
+        "n": 6,
+        "exact": 4,
+        "equivalent": 4
+      },
+      "macro": {
+        "n": 11,
+        "exact": 6,
+        "equivalent": 7
+      },
+      "shop": {
+        "n": 2,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "combat": {
+        "n": 13,
+        "exact": 7,
+        "equivalent": 8
+      },
+      "play": {
+        "n": 7,
+        "exact": 2,
+        "equivalent": 3
+      },
+      "combat_select": {
+        "n": 2,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "potion": {
+        "n": 1,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "macro_select": {
+        "n": 2,
+        "exact": 0,
+        "equivalent": 1
+      },
+      "rest": {
+        "n": 1,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "end_turn": {
+        "n": 3,
+        "exact": 3,
+        "equivalent": 3
+      }
+    }
+  },
+  "best": {
+    "seen": 0,
+    "checkpoint": "defect_qwen4b_effects_20261130/train/adapter.pt",
+    "metrics": {
+      "overall": {
+        "n": 24,
+        "exact": 13,
+        "equivalent": 15
+      },
+      "card_take": {
+        "n": 6,
+        "exact": 4,
+        "equivalent": 4
+      },
+      "macro": {
+        "n": 11,
+        "exact": 6,
+        "equivalent": 7
+      },
+      "shop": {
+        "n": 2,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "combat": {
+        "n": 13,
+        "exact": 7,
+        "equivalent": 8
+      },
+      "play": {
+        "n": 7,
+        "exact": 2,
+        "equivalent": 3
+      },
+      "combat_select": {
+        "n": 2,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "potion": {
+        "n": 1,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "macro_select": {
+        "n": 2,
+        "exact": 0,
+        "equivalent": 1
+      },
+      "rest": {
+        "n": 1,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "end_turn": {
+        "n": 3,
+        "exact": 3,
+        "equivalent": 3
+      }
+    }
+  },
+  "last": {
+    "seen": 16,
+    "checkpoint": "adapter_16.pt",
+    "metrics": {
+      "overall": {
+        "n": 24,
+        "exact": 13,
+        "equivalent": 15
+      },
+      "card_take": {
+        "n": 6,
+        "exact": 4,
+        "equivalent": 4
+      },
+      "macro": {
+        "n": 11,
+        "exact": 6,
+        "equivalent": 7
+      },
+      "shop": {
+        "n": 2,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "combat": {
+        "n": 13,
+        "exact": 7,
+        "equivalent": 8
+      },
+      "play": {
+        "n": 7,
+        "exact": 2,
+        "equivalent": 3
+      },
+      "combat_select": {
+        "n": 2,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "potion": {
+        "n": 1,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "macro_select": {
+        "n": 2,
+        "exact": 0,
+        "equivalent": 1
+      },
+      "rest": {
+        "n": 1,
+        "exact": 1,
+        "equivalent": 1
+      },
+      "end_turn": {
+        "n": 3,
+        "exact": 3,
+        "equivalent": 3
+      }
+    }
+  },
+  "history": [
+    {
+      "seen": 0,
+      "checkpoint": "defect_qwen4b_effects_20261130/train/adapter.pt",
+      "metrics": {
+        "overall": {
+          "n": 24,
+          "exact": 13,
+          "equivalent": 15
+        },
+        "card_take": {
+          "n": 6,
+          "exact": 4,
+          "equivalent": 4
+        },
+        "macro": {
+          "n": 11,
+          "exact": 6,
+          "equivalent": 7
+        },
+        "shop": {
+          "n": 2,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "combat": {
+          "n": 13,
+          "exact": 7,
+          "equivalent": 8
+        },
+        "play": {
+          "n": 7,
+          "exact": 2,
+          "equivalent": 3
+        },
+        "combat_select": {
+          "n": 2,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "potion": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "macro_select": {
+          "n": 2,
+          "exact": 0,
+          "equivalent": 1
+        },
+        "rest": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "end_turn": {
+          "n": 3,
+          "exact": 3,
+          "equivalent": 3
+        }
+      }
+    },
+    {
+      "seen": 16,
+      "checkpoint": "adapter_16.pt",
+      "metrics": {
+        "overall": {
+          "n": 24,
+          "exact": 13,
+          "equivalent": 15
+        },
+        "card_take": {
+          "n": 6,
+          "exact": 4,
+          "equivalent": 4
+        },
+        "macro": {
+          "n": 11,
+          "exact": 6,
+          "equivalent": 7
+        },
+        "shop": {
+          "n": 2,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "combat": {
+          "n": 13,
+          "exact": 7,
+          "equivalent": 8
+        },
+        "play": {
+          "n": 7,
+          "exact": 2,
+          "equivalent": 3
+        },
+        "combat_select": {
+          "n": 2,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "potion": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "macro_select": {
+          "n": 2,
+          "exact": 0,
+          "equivalent": 1
+        },
+        "rest": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "end_turn": {
+          "n": 3,
+          "exact": 3,
+          "equivalent": 3
+        }
+      }
+    }
+  ],
+  "lr": 2e-05,
+  "batch": 32,
+  "microbatch": 2,
+  "group_loss_weight": 0.8,
+  "peak_gib": 8.834,
+  "seconds": 9.9
+}

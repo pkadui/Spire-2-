@@ -1,0 +1,196 @@
+{
+  "config": {
+    "dataset": {
+      "name": "A10-Test50-v1",
+      "game_version": "v0.111.1",
+      "mode": "run",
+      "character": "DEFECT",
+      "ascension": 10,
+      "seed_count": 50,
+      "selection": {
+        "method": "sha256_base32_low_five_bits",
+        "namespace": "JOB:Defect:A10:v0.111.1:Test50:v1",
+        "index_format": "04d",
+        "first_index": 0,
+        "alphabet": "23456789ABCDEFGHJKLMNPQRSTUVWXYZ",
+        "seed_length": 8
+      },
+      "seeds": [
+        "S9EEG2JU",
+        "77SX6H9X",
+        "Z5JPJ863",
+        "7ZEQ8R8U",
+        "54HC227H",
+        "2MVJCC9T",
+        "HBMPXEXF",
+        "XTCA3PJ3",
+        "WFRKFC5F",
+        "K9A2NMEW",
+        "WB2PBW88",
+        "S3VSGGAJ",
+        "MJUEWSCS",
+        "DSP3V4G3",
+        "4P2QC8U7",
+        "V8ZCH9W3",
+        "KCJD5E96",
+        "RF52P2X7",
+        "W77W47E4",
+        "49S8T7JE",
+        "C29L68QD",
+        "THSK5JQ3",
+        "UNB3JYNR",
+        "D7J65ZBA",
+        "2XL66PXM",
+        "GEHDQB2X",
+        "5K32AJPL",
+        "4N2J6J96",
+        "KUAQ4BSF",
+        "JD2GLWKC",
+        "NZHBSUBD",
+        "6BB69CEW",
+        "VADSHEM3",
+        "KSYWKLLU",
+        "LZTYZ2GS",
+        "65N8SQDA",
+        "WPLJCZ47",
+        "KH6USDS7",
+        "U59UC2GZ",
+        "CFN7ZAPN",
+        "WFP5KJNU",
+        "PKPUJGPK",
+        "DSBT7EYA",
+        "458S5656",
+        "J72PMU9E",
+        "4E35E3CB",
+        "LCJUN44L",
+        "DGBU9HQ7",
+        "5YQ5HQEW",
+        "TCH7TQQ2"
+      ]
+    },
+    "manifest_sha256": "8e7ba86684ee38cb68b5d2716fc5bf5bda3791cb3a8fe3d54f27634fe7782f2d",
+    "checkpoint": {
+      "name": "动作蒸馏40K（最终）",
+      "path": "defect_qwen4b_action_opd40k_20261201/training/full/adapter_40000.pt",
+      "sha256": "077916172f67bde4409c9be879a848798c6cd341e045502439ed4eadf5415b6e"
+    },
+    "training_examples": 40000,
+    "modes": [
+      "direct",
+      "reason256"
+    ],
+    "reason_token_limit": 256,
+    "parallel": 16
+  },
+  "validation": {
+    "overall": {
+      "n": 999,
+      "exact": 650,
+      "equivalent": 679
+    },
+    "macro": {
+      "n": 499,
+      "exact": 354,
+      "equivalent": 371
+    },
+    "card_take": {
+      "n": 193,
+      "exact": 146,
+      "equivalent": 146
+    },
+    "shop": {
+      "n": 95,
+      "exact": 57,
+      "equivalent": 57
+    },
+    "play": {
+      "n": 275,
+      "exact": 153,
+      "equivalent": 160
+    },
+    "combat": {
+      "n": 500,
+      "exact": 296,
+      "equivalent": 308
+    },
+    "combat_select": {
+      "n": 80,
+      "exact": 45,
+      "equivalent": 49
+    },
+    "potion": {
+      "n": 45,
+      "exact": 20,
+      "equivalent": 21
+    },
+    "macro_select": {
+      "n": 65,
+      "exact": 35,
+      "equivalent": 52
+    },
+    "rest": {
+      "n": 37,
+      "exact": 28,
+      "equivalent": 28
+    },
+    "end_turn": {
+      "n": 100,
+      "exact": 78,
+      "equivalent": 78
+    },
+    "reward": {
+      "n": 17,
+      "exact": 17,
+      "equivalent": 17
+    },
+    "card_skip": {
+      "n": 32,
+      "exact": 22,
+      "equivalent": 22
+    },
+    "map": {
+      "n": 60,
+      "exact": 49,
+      "equivalent": 49
+    }
+  },
+  "direct": {
+    "requested": 50,
+    "completed": 50,
+    "wins": 1,
+    "win_rate": 0.02,
+    "mean_floor": 32.14,
+    "median_floor": 33.0,
+    "max_floor": 49,
+    "mean_battles_won": 13.56,
+    "incomplete": []
+  },
+  "reason256": {
+    "requested": 50,
+    "completed": 50,
+    "wins": 0,
+    "win_rate": 0.0,
+    "mean_floor": 20.68,
+    "median_floor": 17.0,
+    "max_floor": 46,
+    "mean_battles_won": 16.1,
+    "incomplete": [],
+    "generated": 13619,
+    "empty_reasons": 0,
+    "reason_token_limits": 337
+  },
+  "reason256_vs_direct": {
+    "name": "动作蒸馏40K（最终）",
+    "n": 50,
+    "mean_floor_delta_reason_minus_direct": -11.46,
+    "mean_floor_delta_seed_bootstrap_95": [
+      -15.46,
+      -7.62
+    ],
+    "reason_deeper": 5,
+    "direct_deeper": 33,
+    "same_floor": 12,
+    "reason_only_wins": 0,
+    "direct_only_wins": 1
+  }
+}

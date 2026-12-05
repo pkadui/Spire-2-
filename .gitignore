@@ -1,0 +1,4 @@
+bundles/
+__pycache__/
+*.part
+.venv/

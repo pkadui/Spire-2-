@@ -1,0 +1,158 @@
+{
+  "adapter_sha256": "077916172f67bde4409c9be879a848798c6cd341e045502439ed4eadf5415b6e",
+  "reason_token_limit": 256,
+  "metrics": {
+    "direct": {
+      "overall": {
+        "n": 256,
+        "exact": 167,
+        "equivalent": 178,
+        "direct_exact_same_subset": 167,
+        "corrected": 0,
+        "regressed": 0,
+        "capped": 0
+      },
+      "combat": {
+        "n": 128,
+        "exact": 70,
+        "equivalent": 76,
+        "direct_exact_same_subset": 70,
+        "corrected": 0,
+        "regressed": 0,
+        "capped": 0
+      },
+      "macro": {
+        "n": 128,
+        "exact": 97,
+        "equivalent": 102,
+        "direct_exact_same_subset": 97,
+        "corrected": 0,
+        "regressed": 0,
+        "capped": 0
+      }
+    },
+    "own_reason": {
+      "overall": {
+        "n": 256,
+        "exact": 150,
+        "equivalent": 157,
+        "direct_exact_same_subset": 167,
+        "corrected": 21,
+        "regressed": 38,
+        "capped": 5
+      },
+      "combat": {
+        "n": 128,
+        "exact": 62,
+        "equivalent": 65,
+        "direct_exact_same_subset": 70,
+        "corrected": 11,
+        "regressed": 19,
+        "capped": 2
+      },
+      "macro": {
+        "n": 128,
+        "exact": 88,
+        "equivalent": 92,
+        "direct_exact_same_subset": 97,
+        "corrected": 10,
+        "regressed": 19,
+        "capped": 3
+      }
+    },
+    "teacher_hint": {
+      "overall": {
+        "n": 256,
+        "exact": 203,
+        "equivalent": 214,
+        "direct_exact_same_subset": 167,
+        "corrected": 54,
+        "regressed": 18,
+        "capped": 21
+      },
+      "combat": {
+        "n": 128,
+        "exact": 96,
+        "equivalent": 101,
+        "direct_exact_same_subset": 70,
+        "corrected": 38,
+        "regressed": 12,
+        "capped": 9
+      },
+      "macro": {
+        "n": 128,
+        "exact": 107,
+        "equivalent": 113,
+        "direct_exact_same_subset": 97,
+        "corrected": 16,
+        "regressed": 6,
+        "capped": 12
+      }
+    },
+    "teacher_hint_masked": {
+      "overall": {
+        "n": 256,
+        "exact": 158,
+        "equivalent": 171,
+        "direct_exact_same_subset": 167,
+        "corrected": 27,
+        "regressed": 36,
+        "capped": 0
+      },
+      "combat": {
+        "n": 128,
+        "exact": 58,
+        "equivalent": 65,
+        "direct_exact_same_subset": 70,
+        "corrected": 13,
+        "regressed": 25,
+        "capped": 0
+      },
+      "macro": {
+        "n": 128,
+        "exact": 100,
+        "equivalent": 106,
+        "direct_exact_same_subset": 97,
+        "corrected": 14,
+        "regressed": 11,
+        "capped": 0
+      }
+    },
+    "wrong_hint": {
+      "overall": {
+        "n": 255,
+        "exact": 66,
+        "equivalent": 71,
+        "direct_exact_same_subset": 167,
+        "corrected": 5,
+        "regressed": 106,
+        "capped": 21,
+        "follows_wrong_hint": 144,
+        "direct_follows_wrong_hint": 24
+      },
+      "combat": {
+        "n": 128,
+        "exact": 8,
+        "equivalent": 11,
+        "direct_exact_same_subset": 70,
+        "corrected": 3,
+        "regressed": 65,
+        "capped": 2,
+        "follows_wrong_hint": 91,
+        "direct_follows_wrong_hint": 10
+      },
+      "macro": {
+        "n": 127,
+        "exact": 58,
+        "equivalent": 60,
+        "direct_exact_same_subset": 97,
+        "corrected": 2,
+        "regressed": 41,
+        "capped": 19,
+        "follows_wrong_hint": 53,
+        "direct_follows_wrong_hint": 14
+      }
+    }
+  },
+  "seconds": 852.9
+}

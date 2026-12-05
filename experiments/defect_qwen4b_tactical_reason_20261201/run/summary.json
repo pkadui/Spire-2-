@@ -1,0 +1,544 @@
+{
+  "train": 14336,
+  "train_skipped": [],
+  "adapter_source_sha256": "91de9e297cbd8dcc1e82bf8e55f36ba10eaccd32ecaeca77e59cc08f66ea17af",
+  "before": {
+    "overall": {
+      "n": 256,
+      "valid": 242,
+      "exact": 133,
+      "equivalent": 141,
+      "format": 240
+    },
+    "macro": {
+      "n": 128,
+      "valid": 119,
+      "exact": 76,
+      "equivalent": 80,
+      "format": 117
+    },
+    "shop": {
+      "n": 20,
+      "valid": 17,
+      "exact": 6,
+      "equivalent": 6,
+      "format": 17
+    },
+    "combat": {
+      "n": 128,
+      "valid": 123,
+      "exact": 57,
+      "equivalent": 61,
+      "format": 123
+    },
+    "play": {
+      "n": 71,
+      "valid": 71,
+      "exact": 29,
+      "equivalent": 33,
+      "format": 71
+    },
+    "macro_select": {
+      "n": 18,
+      "valid": 16,
+      "exact": 9,
+      "equivalent": 13,
+      "format": 14
+    },
+    "potion": {
+      "n": 14,
+      "valid": 12,
+      "exact": 1,
+      "equivalent": 1,
+      "format": 13
+    },
+    "card_take": {
+      "n": 51,
+      "valid": 50,
+      "exact": 38,
+      "equivalent": 38,
+      "format": 50
+    },
+    "combat_select": {
+      "n": 21,
+      "valid": 19,
+      "exact": 9,
+      "equivalent": 9,
+      "format": 19
+    },
+    "reward": {
+      "n": 6,
+      "valid": 5,
+      "exact": 5,
+      "equivalent": 5,
+      "format": 5
+    },
+    "end_turn": {
+      "n": 22,
+      "valid": 21,
+      "exact": 18,
+      "equivalent": 18,
+      "format": 20
+    },
+    "map": {
+      "n": 16,
+      "valid": 16,
+      "exact": 12,
+      "equivalent": 12,
+      "format": 16
+    },
+    "rest": {
+      "n": 8,
+      "valid": 6,
+      "exact": 3,
+      "equivalent": 3,
+      "format": 6
+    },
+    "card_skip": {
+      "n": 9,
+      "valid": 9,
+      "exact": 3,
+      "equivalent": 3,
+      "format": 9
+    }
+  },
+  "after": {
+    "overall": {
+      "n": 256,
+      "valid": 252,
+      "exact": 142,
+      "equivalent": 152,
+      "format": 252
+    },
+    "macro": {
+      "n": 128,
+      "valid": 124,
+      "exact": 84,
+      "equivalent": 87,
+      "format": 124
+    },
+    "shop": {
+      "n": 20,
+      "valid": 18,
+      "exact": 9,
+      "equivalent": 9,
+      "format": 18
+    },
+    "combat": {
+      "n": 128,
+      "valid": 128,
+      "exact": 58,
+      "equivalent": 65,
+      "format": 128
+    },
+    "play": {
+      "n": 71,
+      "valid": 71,
+      "exact": 30,
+      "equivalent": 36,
+      "format": 71
+    },
+    "macro_select": {
+      "n": 18,
+      "valid": 16,
+      "exact": 11,
+      "equivalent": 14,
+      "format": 16
+    },
+    "potion": {
+      "n": 14,
+      "valid": 14,
+      "exact": 1,
+      "equivalent": 2,
+      "format": 14
+    },
+    "card_take": {
+      "n": 51,
+      "valid": 51,
+      "exact": 42,
+      "equivalent": 42,
+      "format": 51
+    },
+    "combat_select": {
+      "n": 21,
+      "valid": 21,
+      "exact": 8,
+      "equivalent": 8,
+      "format": 21
+    },
+    "reward": {
+      "n": 6,
+      "valid": 6,
+      "exact": 6,
+      "equivalent": 6,
+      "format": 6
+    },
+    "end_turn": {
+      "n": 22,
+      "valid": 22,
+      "exact": 19,
+      "equivalent": 19,
+      "format": 22
+    },
+    "map": {
+      "n": 16,
+      "valid": 16,
+      "exact": 11,
+      "equivalent": 11,
+      "format": 16
+    },
+    "rest": {
+      "n": 8,
+      "valid": 8,
+      "exact": 5,
+      "equivalent": 5,
+      "format": 8
+    },
+    "card_skip": {
+      "n": 9,
+      "valid": 9,
+      "exact": 0,
+      "equivalent": 0,
+      "format": 9
+    }
+  },
+  "history": [
+    {
+      "seen": 256,
+      "action_loss": 0.692726731300354,
+      "explanation_loss": 1.693905234336853,
+      "seconds": 526.1
+    },
+    {
+      "seen": 512,
+      "action_loss": 0.4987412095069885,
+      "explanation_loss": 1.2815289497375488,
+      "seconds": 591.8
+    },
+    {
+      "seen": 768,
+      "action_loss": 0.6405858993530273,
+      "explanation_loss": 1.0189281702041626,
+      "seconds": 668.9
+    },
+    {
+      "seen": 1024,
+      "action_loss": 0.2716137170791626,
+      "explanation_loss": 0.7262079119682312,
+      "seconds": 737.0
+    },
+    {
+      "seen": 1280,
+      "action_loss": 0.452053427696228,
+      "explanation_loss": 0.6945756673812866,
+      "seconds": 814.3
+    },
+    {
+      "seen": 1536,
+      "action_loss": 0.3611495792865753,
+      "explanation_loss": 0.4442634582519531,
+      "seconds": 889.9
+    },
+    {
+      "seen": 1792,
+      "action_loss": 0.464639276266098,
+      "explanation_loss": 0.49502891302108765,
+      "seconds": 963.5
+    },
+    {
+      "seen": 2048,
+      "action_loss": 0.7251707315444946,
+      "explanation_loss": 0.2740187346935272,
+      "seconds": 1038.4
+    },
+    {
+      "seen": 2304,
+      "action_loss": 0.4671162962913513,
+      "explanation_loss": 0.45508164167404175,
+      "seconds": 1112.2
+    },
+    {
+      "seen": 2560,
+      "action_loss": 0.16369616985321045,
+      "explanation_loss": 0.2642303705215454,
+      "seconds": 1178.6
+    },
+    {
+      "seen": 2816,
+      "action_loss": 0.1802818328142166,
+      "explanation_loss": 0.27898645401000977,
+      "seconds": 1263.8
+    },
+    {
+      "seen": 3072,
+      "action_loss": 0.317762553691864,
+      "explanation_loss": 0.2082621157169342,
+      "seconds": 1333.6
+    },
+    {
+      "seen": 3328,
+      "action_loss": 0.4877399802207947,
+      "explanation_loss": 0.1947282999753952,
+      "seconds": 1408.7
+    },
+    {
+      "seen": 3584,
+      "action_loss": 0.41632765531539917,
+      "explanation_loss": 0.2064957320690155,
+      "seconds": 1473.5
+    },
+    {
+      "seen": 3840,
+      "action_loss": 0.5908801555633545,
+      "explanation_loss": 0.249098539352417,
+      "seconds": 1552.4
+    },
+    {
+      "seen": 4096,
+      "action_loss": 0.36444494128227234,
+      "explanation_loss": 0.14205433428287506,
+      "seconds": 1632.2
+    },
+    {
+      "seen": 4352,
+      "action_loss": 0.45396101474761963,
+      "explanation_loss": 0.17781545221805573,
+      "seconds": 1701.9
+    },
+    {
+      "seen": 4608,
+      "action_loss": 0.33756324648857117,
+      "explanation_loss": 0.10628479719161987,
+      "seconds": 1772.1
+    },
+    {
+      "seen": 4864,
+      "action_loss": 0.44774043560028076,
+      "explanation_loss": 0.17525190114974976,
+      "seconds": 1848.1
+    },
+    {
+      "seen": 5120,
+      "action_loss": 0.37060776352882385,
+      "explanation_loss": 0.11993595212697983,
+      "seconds": 1918.1
+    },
+    {
+      "seen": 5376,
+      "action_loss": 0.4534751772880554,
+      "explanation_loss": 0.11617931723594666,
+      "seconds": 1992.4
+    },
+    {
+      "seen": 5632,
+      "action_loss": 0.38830050826072693,
+      "explanation_loss": 0.09711440652608871,
+      "seconds": 2070.2
+    },
+    {
+      "seen": 5888,
+      "action_loss": 0.38571497797966003,
+      "explanation_loss": 0.08569297194480896,
+      "seconds": 2134.5
+    },
+    {
+      "seen": 6144,
+      "action_loss": 0.35866838693618774,
+      "explanation_loss": 0.1007576733827591,
+      "seconds": 2215.3
+    },
+    {
+      "seen": 6400,
+      "action_loss": 0.31220847368240356,
+      "explanation_loss": 0.09627001732587814,
+      "seconds": 2293.3
+    },
+    {
+      "seen": 6656,
+      "action_loss": 0.4461861550807953,
+      "explanation_loss": 0.14772076904773712,
+      "seconds": 2364.3
+    },
+    {
+      "seen": 6912,
+      "action_loss": 0.5223109126091003,
+      "explanation_loss": 0.10530248284339905,
+      "seconds": 2437.1
+    },
+    {
+      "seen": 7168,
+      "action_loss": 0.3337850570678711,
+      "explanation_loss": 0.12345178425312042,
+      "seconds": 2517.4
+    },
+    {
+      "seen": 7424,
+      "action_loss": 0.38580524921417236,
+      "explanation_loss": 0.09094644337892532,
+      "seconds": 2582.6
+    },
+    {
+      "seen": 7680,
+      "action_loss": 0.30868345499038696,
+      "explanation_loss": 0.1607353687286377,
+      "seconds": 2660.2
+    },
+    {
+      "seen": 7936,
+      "action_loss": 0.15154609084129333,
+      "explanation_loss": 0.06863293051719666,
+      "seconds": 2731.0
+    },
+    {
+      "seen": 8192,
+      "action_loss": 0.3807019591331482,
+      "explanation_loss": 0.083219014108181,
+      "seconds": 2804.5
+    },
+    {
+      "seen": 8448,
+      "action_loss": 0.2575322091579437,
+      "explanation_loss": 0.09208356589078903,
+      "seconds": 2879.7
+    },
+    {
+      "seen": 8704,
+      "action_loss": 0.24716903269290924,
+      "explanation_loss": 0.07177360355854034,
+      "seconds": 2950.7
+    },
+    {
+      "seen": 8960,
+      "action_loss": 0.33359837532043457,
+      "explanation_loss": 0.0666826069355011,
+      "seconds": 3020.0
+    },
+    {
+      "seen": 9216,
+      "action_loss": 0.59492027759552,
+      "explanation_loss": 0.11305908858776093,
+      "seconds": 3102.1
+    },
+    {
+      "seen": 9472,
+      "action_loss": 0.2051858901977539,
+      "explanation_loss": 0.06854312866926193,
+      "seconds": 3169.6
+    },
+    {
+      "seen": 9728,
+      "action_loss": 0.30593353509902954,
+      "explanation_loss": 0.08868607133626938,
+      "seconds": 3250.7
+    },
+    {
+      "seen": 9984,
+      "action_loss": 0.26616156101226807,
+      "explanation_loss": 0.051579929888248444,
+      "seconds": 3322.0
+    },
+    {
+      "seen": 10240,
+      "action_loss": 0.4131319224834442,
+      "explanation_loss": 0.09137994796037674,
+      "seconds": 3396.7
+    },
+    {
+      "seen": 10496,
+      "action_loss": 0.4452645480632782,
+      "explanation_loss": 0.13226738572120667,
+      "seconds": 3466.5
+    },
+    {
+      "seen": 10752,
+      "action_loss": 0.39530888199806213,
+      "explanation_loss": 0.08568264544010162,
+      "seconds": 3543.1
+    },
+    {
+      "seen": 11008,
+      "action_loss": 0.4770488440990448,
+      "explanation_loss": 0.10696305334568024,
+      "seconds": 3618.5
+    },
+    {
+      "seen": 11264,
+      "action_loss": 0.5190311074256897,
+      "explanation_loss": 0.09361954778432846,
+      "seconds": 3688.8
+    },
+    {
+      "seen": 11520,
+      "action_loss": 0.45428529381752014,
+      "explanation_loss": 0.14937925338745117,
+      "seconds": 3765.3
+    },
+    {
+      "seen": 11776,
+      "action_loss": 0.38881003856658936,
+      "explanation_loss": 0.11257117241621017,
+      "seconds": 3845.0
+    },
+    {
+      "seen": 12032,
+      "action_loss": 0.39167720079421997,
+      "explanation_loss": 0.07435502111911774,
+      "seconds": 3914.6
+    },
+    {
+      "seen": 12288,
+      "action_loss": 0.46636009216308594,
+      "explanation_loss": 0.0634913221001625,
+      "seconds": 3986.9
+    },
+    {
+      "seen": 12544,
+      "action_loss": 0.23995964229106903,
+      "explanation_loss": 0.09708520025014877,
+      "seconds": 4062.0
+    },
+    {
+      "seen": 12800,
+      "action_loss": 0.4176566004753113,
+      "explanation_loss": 0.08999836444854736,
+      "seconds": 4129.6
+    },
+    {
+      "seen": 13056,
+      "action_loss": 0.3836308419704437,
+      "explanation_loss": 0.08829173445701599,
+      "seconds": 4205.3
+    },
+    {
+      "seen": 13312,
+      "action_loss": 0.5120953321456909,
+      "explanation_loss": 0.08814024180173874,
+      "seconds": 4280.6
+    },
+    {
+      "seen": 13568,
+      "action_loss": 0.42285698652267456,
+      "explanation_loss": 0.05824868381023407,
+      "seconds": 4353.2
+    },
+    {
+      "seen": 13824,
+      "action_loss": 0.35495203733444214,
+      "explanation_loss": 0.06765758991241455,
+      "seconds": 4422.1
+    },
+    {
+      "seen": 14080,
+      "action_loss": 0.24055257439613342,
+      "explanation_loss": 0.09139806777238846,
+      "seconds": 4495.9
+    },
+    {
+      "seen": 14336,
+      "action_loss": 0.4105384349822998,
+      "explanation_loss": 0.07742466777563095,
+      "seconds": 4571.9
+    }
+  ],
+  "seconds": 4942.1
+}

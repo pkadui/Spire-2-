@@ -1,0 +1,20 @@
+{
+  "train": 104,
+  "combat": 72,
+  "macro": 32,
+  "dev": 256,
+  "coverage": {
+    "attack": 42,
+    "defense": 72,
+    "energy": 63,
+    "positive_synergy": 12,
+    "negative_synergy": 8,
+    "draw": 2
+  },
+  "label_origin": {
+    "teacher": 72
+  },
+  "source": {
+    "on_policy": 72
+  }
+}

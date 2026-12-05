@@ -1,0 +1,29 @@
+{
+  "train": 48885,
+  "dev": 999,
+  "sources": {
+    "teacher": 44856,
+    "on_policy": 4029
+  },
+  "families": {
+    "end_turn": 4982,
+    "macro_select": 1793,
+    "play": 23577,
+    "rest": 1001,
+    "potion": 1769,
+    "card_take": 5683,
+    "shop": 3466,
+    "reward": 683,
+    "map": 2358,
+    "combat_select": 2871,
+    "card_skip": 625,
+    "event": 41,
+    "macro_other": 36
+  },
+  "with_reason": {
+    "macro": 12121,
+    "combat": 26341
+  },
+  "effect_branches": 6173,
+  "seconds": 349.96
+}

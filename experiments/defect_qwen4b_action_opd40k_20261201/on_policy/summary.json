@@ -1,0 +1,8 @@
+{
+  "captured": 44387,
+  "runs": 192,
+  "source_sha256": "91de9e297cbd8dcc1e82bf8e55f36ba10eaccd32ecaeca77e59cc08f66ea17af",
+  "teacher_sha256": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e",
+  "smoke": false,
+  "seconds": 4666.2
+}

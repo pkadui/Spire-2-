@@ -1,0 +1,61 @@
+{
+  "config": {
+    "initial": "$EXPERIMENT_ROOT/defect_opd_formal_20261129/round4/opd-fit/best.pt",
+    "output": "$EXPERIMENT_ROOT/defect_ppo_long_20261130/smoke",
+    "updates": 1,
+    "episodes": 4,
+    "parallel": 4,
+    "max_decisions": 3000,
+    "batch": 32,
+    "microbatch": 4,
+    "max_tokens": 3584,
+    "epochs": 1,
+    "temperature": 0.85,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "target_kl": 0.015,
+    "backbone_lr": 1.5e-06,
+    "head_lr": 4e-05,
+    "value_lr": 0.0003,
+    "seed": 61130,
+    "seed_prefix": "PPS",
+    "smoke": true,
+    "game_version": "v0.111.1",
+    "character": "DEFECT",
+    "ascension": 10,
+    "gamma": 1.0,
+    "reward": {
+      "floor": 0.02,
+      "first_two_bosses": 0.5,
+      "clear": 4.0
+    }
+  },
+  "updates": [
+    {
+      "update": 1,
+      "decisions": 1916,
+      "choices_by_phase": {
+        "macro": 311,
+        "combat": 1605
+      },
+      "games": 4,
+      "wins": 0,
+      "mean_floor": 34.5,
+      "mean_reward": 1.2950000000000004,
+      "terminations": {
+        "done": 4
+      },
+      "optim_steps": 8,
+      "train_examples": 256,
+      "actor_loss": -0.0007720678113400936,
+      "value_loss": 0.01187179323460441,
+      "entropy": 0.6380303800106049,
+      "approx_kl": 0.00011565920448219913,
+      "clip_fraction": 0.0,
+      "kl_stopped": false,
+      "rollout_seconds": 41.49,
+      "train_seconds": 7.75,
+      "peak_allocated_gib": 15.259
+    }
+  ]
+}

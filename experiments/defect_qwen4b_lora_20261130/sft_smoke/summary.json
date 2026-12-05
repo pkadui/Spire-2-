@@ -1,0 +1,25 @@
+{
+  "training_rows": 32,
+  "dev_rows": 8,
+  "rank": 8,
+  "trainable_parameters": 16515072,
+  "epochs": 1,
+  "max_train_tokens": 890,
+  "history": [
+    {
+      "epoch": 0,
+      "dev_loss": 5.964885790813018
+    },
+    {
+      "epoch": 1,
+      "train_loss": 7.146063925544377,
+      "dev_loss": 4.766887490680109
+    }
+  ],
+  "seconds": 9.05,
+  "peak_gib": 8.463,
+  "reloaded": true,
+  "generated_action_match": 0,
+  "generated_action_valid": 5,
+  "generated_action_n": 8
+}

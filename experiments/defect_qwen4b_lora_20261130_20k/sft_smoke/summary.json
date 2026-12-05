@@ -1,0 +1,30 @@
+{
+  "training_rows": 32,
+  "dev_rows": 8,
+  "rank": 8,
+  "trainable_parameters": 16515072,
+  "epochs": 1,
+  "max_train_tokens": 1270,
+  "batch": 16,
+  "microbatch": 2,
+  "lr": 5e-05,
+  "start_adapter": "$EXPERIMENT_ROOT/defect_qwen4b_lora_20261130/sft_run/adapter.pt",
+  "history": [
+    {
+      "epoch": 0,
+      "dev_loss": 3.2303886439678444
+    },
+    {
+      "epoch": 1,
+      "train_loss": 2.1101024715581795,
+      "dev_loss": 2.46344964782687
+    }
+  ],
+  "seconds": 10.06,
+  "peak_gib": 8.749,
+  "reloaded": true,
+  "generated_action_match": 2,
+  "generated_equivalent_match": 3,
+  "generated_action_valid": 8,
+  "generated_action_n": 8
+}

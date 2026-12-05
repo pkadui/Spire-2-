@@ -1,0 +1,141 @@
+{
+  "checkpoint": {
+    "name": "效果49K",
+    "path": "defect_qwen4b_effects_20261130/train/adapter.pt",
+    "sha256": "91de9e297cbd8dcc1e82bf8e55f36ba10eaccd32ecaeca77e59cc08f66ea17af"
+  },
+  "metrics": {
+    "requested": 10,
+    "completed": 10,
+    "wins": 0,
+    "win_rate": 0.0,
+    "mean_floor": 15,
+    "median_floor": 15.5,
+    "max_floor": 33,
+    "mean_battles_won": 5.6,
+    "incomplete": []
+  },
+  "seconds": 189.4,
+  "runs": [
+    {
+      "seed": "GFQSERRH",
+      "termination": "done",
+      "floor": 33,
+      "hp": 0,
+      "steps": 420,
+      "win": false,
+      "battles_won": 14,
+      "max_candidates": 18,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "7E5RGG4T",
+      "termination": "done",
+      "floor": 9,
+      "hp": 0,
+      "steps": 151,
+      "win": false,
+      "battles_won": 4,
+      "max_candidates": 9,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "V646G5DQ",
+      "termination": "done",
+      "floor": 14,
+      "hp": 0,
+      "steps": 204,
+      "win": false,
+      "battles_won": 6,
+      "max_candidates": 20,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "QGYNDS79",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 242,
+      "win": false,
+      "battles_won": 7,
+      "max_candidates": 20,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "PZS77CSD",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 210,
+      "win": false,
+      "battles_won": 7,
+      "max_candidates": 14,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "RSSDJAFU",
+      "termination": "done",
+      "floor": 13,
+      "hp": 0,
+      "steps": 145,
+      "win": false,
+      "battles_won": 3,
+      "max_candidates": 15,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "43H4385B",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 221,
+      "win": false,
+      "battles_won": 6,
+      "max_candidates": 19,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "HTXZZ3D2",
+      "termination": "done",
+      "floor": 17,
+      "hp": 0,
+      "steps": 168,
+      "win": false,
+      "battles_won": 5,
+      "max_candidates": 15,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "K4V4GJ34",
+      "termination": "done",
+      "floor": 8,
+      "hp": 0,
+      "steps": 63,
+      "win": false,
+      "battles_won": 2,
+      "max_candidates": 23,
+      "over_old_limit": 0,
+      "replay_verified": true
+    },
+    {
+      "seed": "6R6RN5X9",
+      "termination": "done",
+      "floor": 5,
+      "hp": 0,
+      "steps": 49,
+      "win": false,
+      "battles_won": 2,
+      "max_candidates": 8,
+      "over_old_limit": 0,
+      "replay_verified": true
+    }
+  ]
+}

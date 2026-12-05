@@ -1,0 +1,78 @@
+{
+  "game_version": "v0.111.1",
+  "seeds": 8,
+  "wins": 6,
+  "multi_candidate": {
+    "macro": 881,
+    "combat": 5134
+  },
+  "seconds": 71.13945724628866,
+  "cpu_check_states": 32,
+  "max_probability_diff": 2.8014183044433594e-06,
+  "runs": [
+    {
+      "seed": "SGS00000",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 49,
+      "steps": 730
+    },
+    {
+      "seed": "SGS00001",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1008
+    },
+    {
+      "seed": "SGS00002",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 917
+    },
+    {
+      "seed": "SGS00003",
+      "stochastic": true,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 924
+    },
+    {
+      "seed": "SGS00004",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 967
+    },
+    {
+      "seed": "SGS00005",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 717
+    },
+    {
+      "seed": "SGS00006",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 17,
+      "steps": 223
+    },
+    {
+      "seed": "SGS00007",
+      "stochastic": true,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1032
+    }
+  ]
+}

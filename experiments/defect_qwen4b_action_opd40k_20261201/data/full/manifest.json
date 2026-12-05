@@ -1,0 +1,37 @@
+{
+  "rows": 40000,
+  "raw_decisions": 44387,
+  "eligible": 44337,
+  "source_policy_sha256": "91de9e297cbd8dcc1e82bf8e55f36ba10eaccd32ecaeca77e59cc08f66ea17af",
+  "teacher_sha256": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e",
+  "seeds": 192,
+  "skipped": {
+    "same_prompt": 35,
+    "context_too_long": 15
+  },
+  "phase": {
+    "macro": 8000,
+    "combat": 32000
+  },
+  "family": {
+    "rest": 581,
+    "map": 1284,
+    "reward": 1927,
+    "card_take": 1349,
+    "shop": 597,
+    "macro_select": 463,
+    "event": 1173,
+    "card_skip": 198,
+    "macro_other": 428,
+    "play": 24664,
+    "end_turn": 4662,
+    "potion": 2445,
+    "combat_select": 229
+  },
+  "student_disagreement": 13912,
+  "student_lethal_end": 56,
+  "train_sha256": "90afa937daf5dcc56998ca0fe9b2c01de748665b1a0ad74464d0d48e3934d52f",
+  "validation_sha256": "5af5eee30c23038d10b109d4302a29e2250f14ae404b9db26cc3042ab9aafa67",
+  "heldout_test_seeds": 50,
+  "heldout_validation_seeds": 48
+}

@@ -1,0 +1,31 @@
+{
+  "termination": "limit",
+  "floor": 2,
+  "hp": 45,
+  "steps": 9,
+  "win": false,
+  "seed": "Q4B0000",
+  "game_version": "v0.111.1",
+  "character": "DEFECT",
+  "ascension": 10,
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "weights": "original",
+  "thinking": true,
+  "decode": "greedy",
+  "combat_budget": 320,
+  "macro_budget": 512,
+  "prompt_sha256": "9831d38b1ad1cc25e2dee6e47d680baab2abeb62b8234edf656a674c66d8016a",
+  "counts": {
+    "macro_choices": 2,
+    "thinking_budget": 8,
+    "thinking_closed": 0,
+    "generated_tokens": 2952,
+    "thinking_tokens": 2952,
+    "combat_choices": 6,
+    "forced": 1
+  },
+  "seconds": 75.87,
+  "replay_verified": true,
+  "battle_wins": 0
+}

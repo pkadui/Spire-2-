@@ -1,0 +1,133 @@
+diff --git a/scripts/train_pipeline_decisions.py b/scripts/train_pipeline_decisions.py
+index 7652491..b759355 100644
+--- a/scripts/train_pipeline_decisions.py
++++ b/scripts/train_pipeline_decisions.py
+@@ -272,6 +272,7 @@ def evaluate_pipeline(model, examples, pad_token, args, objective, path=None):
+     from train_toy_decisions import prediction_record
+     model.eval()
+     rows, totals, count, kinds = [], {k: 0.0 for k in ("ce", "kl", "tv")}, 0, {}
++    hard_count, hard_correct, hard_ce = 0, 0, 0.0
+     all_targets = {name: {"n": 0, "ce": 0.0, "kl": 0.0, "tv": 0.0} for name in ("teacher", "gold_distribution", "observed_outcome")}
+     with torch.inference_mode():
+         for group in pack_complete_questions(examples, args.microbatch_questions, args.max_microbatch_tokens):
+@@ -283,6 +284,10 @@ def evaluate_pipeline(model, examples, pad_token, args, objective, path=None):
+                     raise RuntimeError("Nonfinite evaluation logits")
+                 record = prediction_record(ex, values)
+                 rows.append(record)
++                if ex["gold_index"] is not None:
++                    hard_count += 1
++                    hard_correct += max(range(len(logits)), key=logits.__getitem__) == ex["gold_index"]
++                    hard_ce += distribution_metrics(target_for(ex, "gold"), logits)["ce"]
+                 for target_name in all_targets:
+                     metrics = distribution_metrics(target_for(ex, target_name), logits)
+                     if metrics is not None:
+@@ -308,6 +313,8 @@ def evaluate_pipeline(model, examples, pad_token, args, objective, path=None):
+             for key in ("ce", "kl", "tv"):
+                 bucket[key] /= bucket["n"]
+     return {"questions": len(examples), "objective": objective, "eligible_questions": count,
++            "action_accuracy": hard_correct / hard_count if hard_count else None,
++            "action_ce": hard_ce / hard_count if hard_count else None,
+             **{f"target_{key}": value / count if count else None for key, value in totals.items()},
+             "by_target_kind": kinds, "independent_targets": all_targets,
+             "note": "question-mean distribution recovery; policy targets and reference argmax labels are not observed outcomes"}
+@@ -400,6 +407,8 @@ def main():
+     p.add_argument("--microbatch-questions", type=int, default=4)
+     p.add_argument("--max-microbatch-tokens", type=int, default=16384, help="Complete candidate paths times padded length;0 disables cap")
+     p.add_argument("--eval-every", type=int, default=50)
++    p.add_argument("--epoch-shuffle", action="store_true", help="Shuffle each full-model epoch without replacement")
++    p.add_argument("--select-by", choices=["target_ce", "dev_accuracy", "train_accuracy"], default="target_ce")
+     p.add_argument("--max-length", type=int, default=512)
+     p.add_argument("--seed", type=int, default=17)
+     p.add_argument("--backbone-lr", type=float, default=2e-5)
+@@ -480,6 +489,8 @@ def main():
+     train = [e for e in splits["train"] if target_for(e, args.objective) is not None]
+     if len(train) < args.batch_questions:
+         raise ValueError("Fewer eligible training questions than one effective batch")
++    if args.epoch_shuffle and len(train) % args.batch_questions:
++        raise ValueError("Epoch shuffle requires complete effective batches")
+     if not any(target_for(e, args.objective) is not None for e in splits["dev"]):
+         raise ValueError("No eligible dev targets for the selected objective")
+     # Fail before training if even one complete question cannot satisfy the declared budget.
+@@ -499,16 +510,20 @@ def main():
+               "schema_counts": data_schema_summary(records),
+               "loss_description": "equal question weight; complete candidate normalization; sampled loss is a score-function surrogate" if args.loss == "paired_brier_pg" else "per-question proper loss; complete candidate normalization",
+               "rlcd_candidate": "independent paired categorical proper-reward policy gradient" if args.loss == "paired_brier_pg" else None,
+-              "selection": "minimum dev target CE; held-out test first evaluated after training and checkpoint selection",
++              "selection": args.select_by,
+               "parallelism": "complete candidate paths batched in one backbone call per microbatch; no prefix sharing"}
+     dump(out / "config.json", config); dump(out / "target_audit.json", audit)
+     tokenizer.save_pretrained(out / "tokenizer"); model.backbone.config.save_pretrained(out / "backbone_config")
+     initial = evaluate_pipeline(model, splits["dev"], tokenizer.pad_token_id, args, args.objective, out / "initial_dev.jsonl")
+     dump(out / "initial_dev_metrics.json", initial)
++    if args.select_by == "train_accuracy":
++        dump(out / "initial_train_metrics.json", evaluate_pipeline(model, train, tokenizer.pad_token_id, args, args.objective))
+     head = [param for name, param in model.named_parameters() if not name.startswith("backbone.")]
+     body = list(model.backbone.parameters())
+     optimizer = torch.optim.AdamW([{"params": body, "lr": args.backbone_lr}, {"params": head, "lr": args.head_lr}], weight_decay=.01)
+-    best, best_step, logs = float("inf"), None, []
++    best_score, best_step, logs = None, None, []
++    epoch = []
++    optimization_seconds = 0.0
+     started = time.perf_counter()
+     from calibrated_objectives import grouped_calibrated_loss
+     reward_generator = torch.Generator(device="cuda").manual_seed(args.seed + 104729)
+@@ -518,8 +533,15 @@ def main():
+         for param in body:
+             param.requires_grad_(not warm)
+         optimizer.param_groups[1]["lr"] = args.head_warmup_lr if warm else args.head_lr
+-        batch = random.sample(train, args.batch_questions)
++        if args.epoch_shuffle and not warm:
++            if not epoch:
++                epoch = train.copy()
++                random.shuffle(epoch)
++            batch, epoch = epoch[:args.batch_questions], epoch[args.batch_questions:]
++        else:
++            batch = random.sample(train, args.batch_questions)
+         groups = pack_complete_questions(batch, args.microbatch_questions, args.max_microbatch_tokens)
++        step_started = time.perf_counter()
+         model.train(); optimizer.zero_grad(set_to_none=True)
+         loss_sum = 0.0
+         for group in groups:
+@@ -533,14 +555,24 @@ def main():
+             loss.backward(); loss_sum += float(loss.detach())
+         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0, error_if_nonfinite=True)
+         optimizer.step()
++        torch.cuda.synchronize()
++        step_seconds = time.perf_counter() - step_started
++        optimization_seconds += step_seconds
+         item = {"step": step + 1, "phase": "head" if warm else "full", "loss": loss_sum,
+-                "questions": len(batch), "microbatches": len(groups), "elapsed_seconds": time.perf_counter() - started,
++                "questions": len(batch), "microbatches": len(groups), "step_seconds": step_seconds,
++                "elapsed_seconds": time.perf_counter() - started,
+                 "batch_question_ids_sha256": hashlib.sha256("\n".join(ex["id"] for ex in batch).encode()).hexdigest()}
+         if not warm and ((step + 1 - args.head_steps) % args.eval_every == 0 or step + 1 == args.head_steps + args.steps):
+             metrics = evaluate_pipeline(model, splits["dev"], tokenizer.pad_token_id, args, args.objective)
+             item["dev"] = metrics
+-            if metrics["target_ce"] is not None and math.isfinite(metrics["target_ce"]) and metrics["target_ce"] < best:
+-                best, best_step = metrics["target_ce"], step + 1
++            selection = metrics
++            if args.select_by == "train_accuracy":
++                selection = evaluate_pipeline(model, train, tokenizer.pad_token_id, args, args.objective)
++                item["train_fit"] = selection
++            score = ((-selection["action_accuracy"], selection["action_ce"])
++                     if args.select_by != "target_ce" else (selection["target_ce"],))
++            if all(math.isfinite(v) for v in score) and (best_score is None or score < best_score):
++                best_score, best_step = score, step + 1
+                 save_file({k: v.detach().cpu().contiguous().clone() for k, v in model.state_dict().items()}, out / "best.safetensors")
+         logs.append(item)
+         if step % 12 == 0 or "dev" in item:
+@@ -556,9 +588,13 @@ def main():
+     with (out / "predictions.jsonl").open("w", encoding="utf-8") as handle:
+         for split in final:
+             handle.write((out / f"predictions_{split}.jsonl").read_text(encoding="utf-8"))
+-    summary = {"best_step": best_step, "best_dev_target_ce": best, "selected_on": "dev target CE",
++    if args.select_by == "train_accuracy":
++        final["train"] = evaluate_pipeline(model, train, tokenizer.pad_token_id, args, args.objective, out / "predictions_train.jsonl")
++    summary = {"best_step": best_step, "best_dev_target_ce": final["dev"]["target_ce"], "selected_on": args.select_by,
+                "objective": args.objective, "metrics_by_split": final, "temperature": 1.0,
+                "temperature_fitted": False, "training_seconds": time.perf_counter() - started,
++               "optimization_seconds": optimization_seconds,
++               "decisions_per_optimization_second": sum(item["questions"] for item in logs) / optimization_seconds,
+                "max_gpu_allocated_gb": torch.cuda.max_memory_allocated() / 1e9}
+     dump(out / "train_log.json", logs); dump(out / "summary.json", summary)
+     print(json.dumps({"done": str(out), **summary}), flush=True)

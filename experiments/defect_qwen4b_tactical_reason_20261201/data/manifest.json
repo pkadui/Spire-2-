@@ -1,0 +1,21 @@
+{
+  "train": 14336,
+  "combat": 10240,
+  "macro": 4096,
+  "dev": 256,
+  "coverage": {
+    "attack": 5908,
+    "defense": 10240,
+    "energy": 8958,
+    "positive_synergy": 2820,
+    "negative_synergy": 848,
+    "draw": 1503
+  },
+  "label_origin": {
+    "teacher": 10240
+  },
+  "source": {
+    "on_policy": 3128,
+    "teacher": 7112
+  }
+}

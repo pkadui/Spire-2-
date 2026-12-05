@@ -1,0 +1,336 @@
+{
+  "training": {
+    "examples": 3000,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.10740215182579158,
+        "dev_loss": 0.009687521691009287,
+        "elapsed_seconds": 103.27398959174752
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.008984934186582555,
+        "dev_loss": 0.006595652070036919,
+        "elapsed_seconds": 203.49718533456326
+      }
+    ],
+    "best_dev_loss": 0.006595652070036919,
+    "peak_gib": 3.9567646980285645,
+    "seconds": 203.63095072843134,
+    "parameters": 5046272
+  },
+  "dataset": {
+    "TR": {
+      "rows": 3000,
+      "families": {
+        "survival": 600,
+        "target": 600,
+        "vulnerable": 600,
+        "orbs": 600,
+        "energy": 600
+      },
+      "answers": {
+        "B": 818,
+        "A": 863,
+        "平手": 1319
+      }
+    },
+    "DV": {
+      "rows": 84,
+      "families": {
+        "survival": 22,
+        "target": 18,
+        "vulnerable": 17,
+        "orbs": 2,
+        "energy": 25
+      },
+      "answers": {
+        "B": 19,
+        "A": 23,
+        "平手": 42
+      }
+    },
+    "TE": {
+      "rows": 111,
+      "families": {
+        "survival": 30,
+        "target": 26,
+        "vulnerable": 22,
+        "orbs": 3,
+        "energy": 30
+      },
+      "answers": {
+        "A": 37,
+        "B": 26,
+        "平手": 48
+      }
+    },
+    "NU": {
+      "rows": 32,
+      "families": {
+        "survival": 32
+      },
+      "answers": {
+        "B": 19,
+        "A": 13
+      }
+    },
+    "IC": {
+      "rows": 64,
+      "families": {
+        "survival": 32,
+        "target": 32
+      },
+      "answers": {
+        "A": 24,
+        "B": 16,
+        "平手": 24
+      }
+    },
+    "FIXED": {
+      "rows": 2,
+      "families": {
+        "survival": 2
+      },
+      "answers": {
+        "B": 1,
+        "A": 1
+      }
+    }
+  },
+  "sft": {
+    "FIXED": {
+      "all": {
+        "n": 2,
+        "answer_correct": 2,
+        "facts_correct": 2,
+        "full_correct": 2,
+        "think_closed": 2,
+        "at_limit": 0
+      },
+      "survival": {
+        "n": 2,
+        "answer_correct": 2,
+        "facts_correct": 2,
+        "full_correct": 2,
+        "think_closed": 2,
+        "at_limit": 0
+      }
+    },
+    "TE": {
+      "all": {
+        "n": 111,
+        "answer_correct": 106,
+        "facts_correct": 89,
+        "full_correct": 89,
+        "think_closed": 111,
+        "at_limit": 0
+      },
+      "survival": {
+        "n": 30,
+        "answer_correct": 28,
+        "facts_correct": 28,
+        "full_correct": 28,
+        "think_closed": 30,
+        "at_limit": 0
+      },
+      "target": {
+        "n": 26,
+        "answer_correct": 25,
+        "facts_correct": 25,
+        "full_correct": 25,
+        "think_closed": 26,
+        "at_limit": 0
+      },
+      "vulnerable": {
+        "n": 22,
+        "answer_correct": 22,
+        "facts_correct": 5,
+        "full_correct": 5,
+        "think_closed": 22,
+        "at_limit": 0
+      },
+      "orbs": {
+        "n": 3,
+        "answer_correct": 3,
+        "facts_correct": 3,
+        "full_correct": 3,
+        "think_closed": 3,
+        "at_limit": 0
+      },
+      "energy": {
+        "n": 30,
+        "answer_correct": 28,
+        "facts_correct": 28,
+        "full_correct": 28,
+        "think_closed": 30,
+        "at_limit": 0
+      }
+    },
+    "NU": {
+      "all": {
+        "n": 32,
+        "answer_correct": 31,
+        "facts_correct": 31,
+        "full_correct": 31,
+        "think_closed": 32,
+        "at_limit": 0
+      },
+      "survival": {
+        "n": 32,
+        "answer_correct": 31,
+        "facts_correct": 31,
+        "full_correct": 31,
+        "think_closed": 32,
+        "at_limit": 0
+      }
+    },
+    "IC": {
+      "all": {
+        "n": 64,
+        "answer_correct": 61,
+        "facts_correct": 61,
+        "full_correct": 61,
+        "think_closed": 64,
+        "at_limit": 0
+      },
+      "survival": {
+        "n": 32,
+        "answer_correct": 30,
+        "facts_correct": 30,
+        "full_correct": 30,
+        "think_closed": 32,
+        "at_limit": 0
+      },
+      "target": {
+        "n": 32,
+        "answer_correct": 31,
+        "facts_correct": 31,
+        "full_correct": 31,
+        "think_closed": 32,
+        "at_limit": 0
+      }
+    }
+  },
+  "original": {
+    "FIXED": {
+      "all": {
+        "n": 2,
+        "answer_correct": 0,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 0,
+        "at_limit": 2
+      },
+      "survival": {
+        "n": 2,
+        "answer_correct": 0,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 0,
+        "at_limit": 2
+      }
+    },
+    "TE": {
+      "all": {
+        "n": 111,
+        "answer_correct": 12,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 39,
+        "at_limit": 75
+      },
+      "survival": {
+        "n": 30,
+        "answer_correct": 0,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 1,
+        "at_limit": 29
+      },
+      "target": {
+        "n": 26,
+        "answer_correct": 2,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 14,
+        "at_limit": 14
+      },
+      "vulnerable": {
+        "n": 22,
+        "answer_correct": 0,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 1,
+        "at_limit": 21
+      },
+      "orbs": {
+        "n": 3,
+        "answer_correct": 0,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 0,
+        "at_limit": 3
+      },
+      "energy": {
+        "n": 30,
+        "answer_correct": 10,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 23,
+        "at_limit": 8
+      }
+    },
+    "NU": {
+      "all": {
+        "n": 32,
+        "answer_correct": 3,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 4,
+        "at_limit": 29
+      },
+      "survival": {
+        "n": 32,
+        "answer_correct": 3,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 4,
+        "at_limit": 29
+      }
+    },
+    "IC": {
+      "all": {
+        "n": 64,
+        "answer_correct": 2,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 17,
+        "at_limit": 51
+      },
+      "survival": {
+        "n": 32,
+        "answer_correct": 0,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 1,
+        "at_limit": 32
+      },
+      "target": {
+        "n": 32,
+        "answer_correct": 2,
+        "facts_correct": 0,
+        "full_correct": 0,
+        "think_closed": 16,
+        "at_limit": 19
+      }
+    }
+  },
+  "decoding": {
+    "max_new_tokens": 384,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20
+  }
+}

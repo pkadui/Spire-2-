@@ -1,0 +1,230 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "tokenizer_config_sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+  "seed_manifest_sha256": "8e7ba86684ee38cb68b5d2716fc5bf5bda3791cb3a8fe3d54f27634fe7782f2d",
+  "seeds": {
+    "train": 358,
+    "dev": 48
+  },
+  "earlier_sft_seeds_checked": 313,
+  "test_seeds_excluded": 50,
+  "input_sha256": {
+    "effects49k": {
+      "train": "e7f0d24197861b3f72bb9ce9464aaa0614ff6cb3495367df9d0956e7cc5fb83a",
+      "dev": "5af5eee30c23038d10b109d4302a29e2250f14ae404b9db26cc3042ab9aafa67"
+    },
+    "tactical14k": {
+      "train": "3a544f58ac623e964a27960d8daf30bcd1120b0b746f291ada78ce7d75572b74",
+      "dev": "cef351b712dac79206ee196aee22cf9638f28415812ac711bf93587a0d8eb9cb"
+    }
+  },
+  "train": {
+    "input_rows": {
+      "effects49k": 48885,
+      "tactical14k": 14336
+    },
+    "audit": {
+      "duplicate_decisions": 14336,
+      "tactical_fills_missing_reason": 1117
+    },
+    "coverage": [
+      {
+        "mode": "action_only",
+        "source": "effects49k",
+        "phase": "combat",
+        "rows": 5787
+      },
+      {
+        "mode": "action_only",
+        "source": "effects49k",
+        "phase": "macro",
+        "rows": 3519
+      },
+      {
+        "mode": "think",
+        "source": "effects49k",
+        "phase": "combat",
+        "rows": 17172
+      },
+      {
+        "mode": "think",
+        "source": "effects49k",
+        "phase": "macro",
+        "rows": 8071
+      },
+      {
+        "mode": "think",
+        "source": "tactical14k",
+        "phase": "combat",
+        "rows": 10240
+      },
+      {
+        "mode": "think",
+        "source": "tactical14k",
+        "phase": "macro",
+        "rows": 4096
+      }
+    ],
+    "reason_origins": {
+      "effects_recorded": 8071,
+      "tactical_evidence": 14336,
+      "action_only": 9306,
+      "effects_compared": 17172
+    },
+    "prompt_cleanup": {
+      "unconditional_rule_paragraph_removed": 48885,
+      "zero_frost_field_removed": 13871,
+      "standing_channel_explainer_replaced": 33135,
+      "standing_frost_explainer_removed": 10451,
+      "standing_lightning_explainer_removed": 3919,
+      "unused_next_channel_hint_removed": 5589
+    },
+    "lengths": {
+      "think": {
+        "total": {
+          "p50": 814,
+          "p95": 1117,
+          "max": 1800,
+          "above_2048": 0
+        },
+        "completion": {
+          "p50": 135,
+          "p95": 212,
+          "max": 318,
+          "above_2048": 0
+        }
+      },
+      "action_only": {
+        "total": {
+          "p50": 703,
+          "p95": 974,
+          "max": 1653,
+          "above_2048": 0
+        },
+        "completion": {
+          "p50": 4,
+          "p95": 4,
+          "max": 4,
+          "above_2048": 0
+        }
+      }
+    },
+    "files": {
+      "think": {
+        "name": "train_think.jsonl.gz",
+        "rows": 39579,
+        "sha256": "0616ec3b1d8a5b49f5e82a631169464d05b23ecf438f2d9e3f52252df1bb1af7"
+      },
+      "action_only": {
+        "name": "train_action_only.jsonl.gz",
+        "rows": 9306,
+        "sha256": "6f1be75134c3a4ec0f17b91ee329fe38c4dd9c24dc9c8682c5be90664e5f64be"
+      }
+    }
+  },
+  "dev": {
+    "input_rows": {
+      "effects49k": 999,
+      "tactical14k": 256
+    },
+    "audit": {
+      "duplicate_decisions": 256,
+      "tactical_fills_missing_reason": 8
+    },
+    "coverage": [
+      {
+        "mode": "action_only",
+        "source": "effects49k",
+        "phase": "combat",
+        "rows": 161
+      },
+      {
+        "mode": "action_only",
+        "source": "effects49k",
+        "phase": "macro",
+        "rows": 40
+      },
+      {
+        "mode": "think",
+        "source": "effects49k",
+        "phase": "combat",
+        "rows": 251
+      },
+      {
+        "mode": "think",
+        "source": "effects49k",
+        "phase": "macro",
+        "rows": 356
+      },
+      {
+        "mode": "think",
+        "source": "tactical14k",
+        "phase": "combat",
+        "rows": 88
+      },
+      {
+        "mode": "think",
+        "source": "tactical14k",
+        "phase": "macro",
+        "rows": 103
+      }
+    ],
+    "reason_origins": {
+      "effects_recorded": 356,
+      "effects_compared": 251,
+      "tactical_evidence": 191,
+      "action_only": 201
+    },
+    "prompt_cleanup": {
+      "unconditional_rule_paragraph_removed": 999,
+      "zero_frost_field_removed": 194,
+      "standing_channel_explainer_replaced": 500,
+      "standing_frost_explainer_removed": 138,
+      "standing_lightning_explainer_removed": 63,
+      "unused_next_channel_hint_removed": 78
+    },
+    "lengths": {
+      "think": {
+        "total": {
+          "p50": 814,
+          "p95": 1080,
+          "max": 1530,
+          "above_2048": 0
+        },
+        "completion": {
+          "p50": 115,
+          "p95": 157,
+          "max": 188,
+          "above_2048": 0
+        }
+      },
+      "action_only": {
+        "total": {
+          "p50": 682,
+          "p95": 1012,
+          "max": 1420,
+          "above_2048": 0
+        },
+        "completion": {
+          "p50": 4,
+          "p95": 4,
+          "max": 4,
+          "above_2048": 0
+        }
+      }
+    },
+    "files": {
+      "think": {
+        "name": "dev_think.jsonl.gz",
+        "rows": 798,
+        "sha256": "ebd3079ece5cc87efdaa6ab152ab7d0c740d130fe900b44cb26676d0b20e6024"
+      },
+      "action_only": {
+        "name": "dev_action_only.jsonl.gz",
+        "rows": 201,
+        "sha256": "340cc0a1214c816b7aa2a43872941ef562bfce255c24bbe1d0c68605c22f235b"
+      }
+    }
+  }
+}

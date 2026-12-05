@@ -1,0 +1,24 @@
+{
+  "termination": "done",
+  "floor": 14,
+  "hp": 0,
+  "steps": 203,
+  "win": false,
+  "seed": "Q4S0003",
+  "game_version": "v0.111.1",
+  "character": "DEFECT",
+  "ascension": 10,
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "weights": "$EXPERIMENT_ROOT/defect_qwen4b_lora_20261130_20k/sft_run/adapter.pt",
+  "counts": {
+    "model_choices": 186,
+    "macro_choices": 32,
+    "format_repairs": 0,
+    "generated_tokens": 6545,
+    "combat_choices": 154,
+    "forced": 17
+  },
+  "seconds": 252.91,
+  "replay_verified": true
+}

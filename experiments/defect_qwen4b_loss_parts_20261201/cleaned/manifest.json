@@ -1,0 +1,30 @@
+{
+  "train": {
+    "source": "defect_qwen4b_tactical_reason_20261201/data/train.jsonl.gz",
+    "source_sha256": "3a544f58ac623e964a27960d8daf30bcd1120b0b746f291ada78ce7d75572b74",
+    "changes": {
+      "standing_channel_explainer_replaced": 10224,
+      "standing_frost_explainer_removed": 3876,
+      "standing_lightning_explainer_removed": 1065,
+      "unconditional_rule_paragraph_removed": 14336,
+      "rows": 14336,
+      "changed": 14336,
+      "unused_next_channel_hint_removed": 1798,
+      "zero_frost_field_removed": 4772
+    }
+  },
+  "dev": {
+    "source": "defect_qwen4b_tactical_reason_20261201/data/dev.jsonl.gz",
+    "source_sha256": "cef351b712dac79206ee196aee22cf9638f28415812ac711bf93587a0d8eb9cb",
+    "changes": {
+      "unconditional_rule_paragraph_removed": 256,
+      "rows": 256,
+      "changed": 256,
+      "zero_frost_field_removed": 56,
+      "standing_channel_explainer_replaced": 128,
+      "standing_frost_explainer_removed": 39,
+      "standing_lightning_explainer_removed": 17,
+      "unused_next_channel_hint_removed": 15
+    }
+  }
+}

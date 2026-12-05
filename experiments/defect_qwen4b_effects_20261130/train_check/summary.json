@@ -1,0 +1,127 @@
+{
+  "rows": 32,
+  "history": [
+    {
+      "examples": 0,
+      "metrics": {
+        "card_take": {
+          "n": 4,
+          "exact": 2,
+          "equivalent": 2
+        },
+        "macro": {
+          "n": 8,
+          "exact": 3,
+          "equivalent": 4
+        },
+        "overall": {
+          "n": 16,
+          "exact": 5,
+          "equivalent": 7
+        },
+        "shop": {
+          "n": 2,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "play": {
+          "n": 5,
+          "exact": 1,
+          "equivalent": 2
+        },
+        "combat": {
+          "n": 8,
+          "exact": 2,
+          "equivalent": 3
+        },
+        "combat_select": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "potion": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "macro_select": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 1
+        },
+        "rest": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "end_turn": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        }
+      }
+    },
+    {
+      "examples": 32,
+      "metrics": {
+        "card_take": {
+          "n": 4,
+          "exact": 2,
+          "equivalent": 2
+        },
+        "macro": {
+          "n": 8,
+          "exact": 4,
+          "equivalent": 4
+        },
+        "overall": {
+          "n": 16,
+          "exact": 6,
+          "equivalent": 7
+        },
+        "shop": {
+          "n": 2,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "play": {
+          "n": 5,
+          "exact": 1,
+          "equivalent": 2
+        },
+        "combat": {
+          "n": 8,
+          "exact": 2,
+          "equivalent": 3
+        },
+        "combat_select": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "potion": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "macro_select": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "rest": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "end_turn": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        }
+      }
+    }
+  ],
+  "peak_gib": 9.417,
+  "seconds": 13.62
+}

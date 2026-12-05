@@ -1,0 +1,117 @@
+{
+  "rows": 32,
+  "history": [
+    {
+      "examples": 0,
+      "metrics": {
+        "macro": {
+          "n": 11,
+          "exact": 6,
+          "equivalent": 6
+        },
+        "overall": {
+          "n": 16,
+          "exact": 9,
+          "equivalent": 9
+        },
+        "card_skip": {
+          "n": 2,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "macro_select": {
+          "n": 2,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "combat": {
+          "n": 5,
+          "exact": 3,
+          "equivalent": 3
+        },
+        "play": {
+          "n": 5,
+          "exact": 3,
+          "equivalent": 3
+        },
+        "card_take": {
+          "n": 4,
+          "exact": 4,
+          "equivalent": 4
+        },
+        "map": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "rest": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "reward": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        }
+      }
+    },
+    {
+      "examples": 32,
+      "metrics": {
+        "macro": {
+          "n": 11,
+          "exact": 6,
+          "equivalent": 6
+        },
+        "overall": {
+          "n": 16,
+          "exact": 9,
+          "equivalent": 9
+        },
+        "card_skip": {
+          "n": 2,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "macro_select": {
+          "n": 2,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "combat": {
+          "n": 5,
+          "exact": 3,
+          "equivalent": 3
+        },
+        "play": {
+          "n": 5,
+          "exact": 3,
+          "equivalent": 3
+        },
+        "card_take": {
+          "n": 4,
+          "exact": 4,
+          "equivalent": 4
+        },
+        "map": {
+          "n": 1,
+          "exact": 0,
+          "equivalent": 0
+        },
+        "rest": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        },
+        "reward": {
+          "n": 1,
+          "exact": 1,
+          "equivalent": 1
+        }
+      }
+    }
+  ],
+  "peak_gib": 9.473,
+  "seconds": 13.03
+}

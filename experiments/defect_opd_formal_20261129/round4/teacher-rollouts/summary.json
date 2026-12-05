@@ -1,0 +1,494 @@
+{
+  "game_version": "v0.111.1",
+  "seeds": 60,
+  "wins": 45,
+  "multi_candidate": {
+    "macro": 6522,
+    "combat": 39254
+  },
+  "seconds": 177.1917965132743,
+  "cpu_check_states": 40,
+  "max_probability_diff": 1.7285346984863281e-06,
+  "runs": [
+    {
+      "seed": "OPD400000",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 780
+    },
+    {
+      "seed": "OPD400001",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1082
+    },
+    {
+      "seed": "OPD400002",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 847
+    },
+    {
+      "seed": "OPD400003",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1162
+    },
+    {
+      "seed": "OPD400004",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 874
+    },
+    {
+      "seed": "OPD400005",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 820
+    },
+    {
+      "seed": "OPD400006",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 717
+    },
+    {
+      "seed": "OPD400007",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 906
+    },
+    {
+      "seed": "OPD400008",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 51,
+      "steps": 832
+    },
+    {
+      "seed": "OPD400009",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 790
+    },
+    {
+      "seed": "OPD400010",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 49,
+      "steps": 1004
+    },
+    {
+      "seed": "OPD400011",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1005
+    },
+    {
+      "seed": "OPD400012",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 941
+    },
+    {
+      "seed": "OPD400013",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1032
+    },
+    {
+      "seed": "OPD400014",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 926
+    },
+    {
+      "seed": "OPD400015",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 870
+    },
+    {
+      "seed": "OPD400016",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 42,
+      "steps": 652
+    },
+    {
+      "seed": "OPD400017",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1000
+    },
+    {
+      "seed": "OPD400018",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 49,
+      "steps": 843
+    },
+    {
+      "seed": "OPD400019",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 935
+    },
+    {
+      "seed": "OPD400020",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1110
+    },
+    {
+      "seed": "OPD400021",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 922
+    },
+    {
+      "seed": "OPD400022",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 975
+    },
+    {
+      "seed": "OPD400023",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 49,
+      "steps": 827
+    },
+    {
+      "seed": "OPD400024",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 908
+    },
+    {
+      "seed": "OPD400025",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 33,
+      "steps": 630
+    },
+    {
+      "seed": "OPD400026",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 704
+    },
+    {
+      "seed": "OPD400027",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 17,
+      "steps": 287
+    },
+    {
+      "seed": "OPD400028",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 882
+    },
+    {
+      "seed": "OPD400029",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 924
+    },
+    {
+      "seed": "OPD400030",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1018
+    },
+    {
+      "seed": "OPD400031",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1050
+    },
+    {
+      "seed": "OPD400032",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 27,
+      "steps": 466
+    },
+    {
+      "seed": "OPD400033",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1061
+    },
+    {
+      "seed": "OPD400034",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1037
+    },
+    {
+      "seed": "OPD400035",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 865
+    },
+    {
+      "seed": "OPD400036",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 840
+    },
+    {
+      "seed": "OPD400037",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 17,
+      "steps": 274
+    },
+    {
+      "seed": "OPD400038",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 1087
+    },
+    {
+      "seed": "OPD400039",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 733
+    },
+    {
+      "seed": "OPD400040",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 12,
+      "steps": 165
+    },
+    {
+      "seed": "OPD400041",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 729
+    },
+    {
+      "seed": "OPD400042",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 779
+    },
+    {
+      "seed": "OPD400043",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 903
+    },
+    {
+      "seed": "OPD400044",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 42,
+      "steps": 598
+    },
+    {
+      "seed": "OPD400045",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 929
+    },
+    {
+      "seed": "OPD400046",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 894
+    },
+    {
+      "seed": "OPD400047",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 39,
+      "steps": 648
+    },
+    {
+      "seed": "OPD400048",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 731
+    },
+    {
+      "seed": "OPD400049",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 843
+    },
+    {
+      "seed": "OPD400050",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 771
+    },
+    {
+      "seed": "OPD400051",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 706
+    },
+    {
+      "seed": "OPD400052",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 950
+    },
+    {
+      "seed": "OPD400053",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 33,
+      "steps": 425
+    },
+    {
+      "seed": "OPD400054",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 31,
+      "steps": 391
+    },
+    {
+      "seed": "OPD400055",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 783
+    },
+    {
+      "seed": "OPD400056",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 49,
+      "steps": 796
+    },
+    {
+      "seed": "OPD400057",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 975
+    },
+    {
+      "seed": "OPD400058",
+      "stochastic": false,
+      "termination": "done",
+      "win": false,
+      "floor": 49,
+      "steps": 1089
+    },
+    {
+      "seed": "OPD400059",
+      "stochastic": false,
+      "termination": "done",
+      "win": true,
+      "floor": 49,
+      "steps": 851
+    }
+  ]
+}

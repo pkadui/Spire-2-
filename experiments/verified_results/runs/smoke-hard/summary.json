@@ -1,0 +1,92 @@
+{
+  "best_step": 112,
+  "best_dev_target_ce": 1.243419875104105,
+  "selected_on": "dev_accuracy",
+  "objective": "gold_distribution",
+  "metrics_by_split": {
+    "dev": {
+      "questions": 100,
+      "objective": "gold_distribution",
+      "eligible_questions": 100,
+      "action_accuracy": 0.48,
+      "action_ce": 1.243419875104105,
+      "target_ce": 1.243419875104105,
+      "target_kl": 1.243419875104105,
+      "target_tv": 0.6437898648525464,
+      "by_target_kind": {
+        "deterministic_truth": {
+          "n": 100,
+          "ce": 1.243419875104105,
+          "kl": 1.243419875104105,
+          "tv": 0.6437898648525464
+        }
+      },
+      "independent_targets": {
+        "teacher": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        },
+        "gold_distribution": {
+          "n": 100,
+          "ce": 1.243419875104105,
+          "kl": 1.243419875104105,
+          "tv": 0.6437898648525464
+        },
+        "observed_outcome": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        }
+      },
+      "note": "question-mean distribution recovery; policy targets and reference argmax labels are not observed outcomes"
+    },
+    "test": {
+      "questions": 100,
+      "objective": "gold_distribution",
+      "eligible_questions": 100,
+      "action_accuracy": 0.48,
+      "action_ce": 1.2450835656203683,
+      "target_ce": 1.2450835656203683,
+      "target_kl": 1.2450835656203683,
+      "target_tv": 0.6133589007526193,
+      "by_target_kind": {
+        "deterministic_truth": {
+          "n": 100,
+          "ce": 1.2450835656203683,
+          "kl": 1.2450835656203683,
+          "tv": 0.6133589007526193
+        }
+      },
+      "independent_targets": {
+        "teacher": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        },
+        "gold_distribution": {
+          "n": 100,
+          "ce": 1.2450835656203683,
+          "kl": 1.2450835656203683,
+          "tv": 0.6133589007526193
+        },
+        "observed_outcome": {
+          "n": 0,
+          "ce": 0.0,
+          "kl": 0.0,
+          "tv": 0.0
+        }
+      },
+      "note": "question-mean distribution recovery; policy targets and reference argmax labels are not observed outcomes"
+    }
+  },
+  "temperature": 1.0,
+  "temperature_fitted": false,
+  "training_seconds": 222.98113133013248,
+  "optimization_seconds": 189.9540396425873,
+  "decisions_per_optimization_second": 4.71693048321526,
+  "max_gpu_allocated_gb": 12.394184704
+}

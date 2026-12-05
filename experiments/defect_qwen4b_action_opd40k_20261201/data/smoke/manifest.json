@@ -1,0 +1,24 @@
+{
+  "rows": 16,
+  "raw_decisions": 27,
+  "eligible": 27,
+  "source_policy_sha256": "91de9e297cbd8dcc1e82bf8e55f36ba10eaccd32ecaeca77e59cc08f66ea17af",
+  "teacher_sha256": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e",
+  "seeds": 2,
+  "skipped": {},
+  "phase": {
+    "macro": 3,
+    "combat": 13
+  },
+  "family": {
+    "event": 2,
+    "reward": 1,
+    "play": 13
+  },
+  "student_disagreement": 8,
+  "student_lethal_end": 0,
+  "train_sha256": "5fd485ab20538e3c1f5dffb0d6ddd6aa0ee0fb943b50450d7cc5d6ec0f58737f",
+  "validation_sha256": "5af5eee30c23038d10b109d4302a29e2250f14ae404b9db26cc3042ab9aafa67",
+  "heldout_test_seeds": 50,
+  "heldout_validation_seeds": 48
+}

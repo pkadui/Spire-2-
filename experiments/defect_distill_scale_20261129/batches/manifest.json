@@ -1,0 +1,37 @@
+{
+  "teacher_completed": 512,
+  "available_new_combat": 326332,
+  "available_new_macro": 56446,
+  "batches": {
+    "stage1": {
+      "new_decisions": 100000,
+      "rehearsal": 5000,
+      "total": 105000,
+      "new_seeds": 512,
+      "phases": {
+        "combat": 86120,
+        "macro": 18880
+      }
+    },
+    "stage2": {
+      "new_decisions": 100000,
+      "rehearsal": 5000,
+      "total": 105000,
+      "new_seeds": 512,
+      "phases": {
+        "combat": 86150,
+        "macro": 18850
+      }
+    },
+    "stage3": {
+      "new_decisions": 100000,
+      "rehearsal": 5000,
+      "total": 105000,
+      "new_seeds": 512,
+      "phases": {
+        "combat": 86202,
+        "macro": 18798
+      }
+    }
+  }
+}
