@@ -112,7 +112,8 @@ def main():
         verify = assets_on_github(token, rid)
         if not all(consistent(verify.get(a["name"]), a) for a in m["assets"]):
             raise SystemExit("Release remains a draft because assets are missing or differ")
-        release = request(token, "PATCH", f"{API}/releases/{rid}", {"draft": False})
+        release = request(token, "PATCH", f"{API}/releases/{rid}",
+                          {"draft": False, "target_commitish": args.commit})
         print(release["html_url"], flush=True)
 
 

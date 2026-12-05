@@ -104,7 +104,7 @@ def main():
         text.append(f"| [{a['name']}]({DOWNLOAD}/{a['name']}) | {a['bytes'] / 2**20:.2f} | `{a['sha256']}` |")
     text.extend([
         "", "每个文件的所在包和大小见 [archives.json](archives.json)。其中 `redacted: true` 表示文本中的本机或服务器路径已匿名化。"
-        "不含第三方游戏程序集、已安装的运行环境、基础权重与原样复制的上游数据。"
+        "游戏程序集、已安装的运行环境、基础权重和上游全量回放通过各自来源获取。"
         "早期全量历史模型快照单列在 `large_snapshots_outside_release`。相关配置、指标和训练数据随各阶段包保留。", "",
         "## 按用途恢复", "",
         "- 全部实验数据和回放可以运行 `python tools/restore.py --data-only`。",

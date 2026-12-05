@@ -23,6 +23,7 @@ DATA_BINARY = {".pt", ".safetensors", ".npz", ".npy", ".png", ".jpg", ".webp"}
 PRIVATE_ROOT = re.compile(rb"/home/u\d{10,}/nanojev_smoke\.[A-Za-z0-9_-]+")
 PRIVATE_WIN = re.compile(rb"(?:/?[A-Za-z]:[/\\]+Users[/\\]+[^/\\\s\"\x27]+[/\\]+Downloads[/\\]+JOB[/\\]+)")
 ACCOUNT = re.compile(rb"(?<![A-Za-z0-9])u\d{10,}(?![A-Za-z0-9])")
+PRIVATE_IP = re.compile(rb"(?<![\d.])(?:10\.\d{1,3}|192\.168|172\.(?:1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}(?![\d.])")
 SECRET = re.compile(
     rb"(?:-----BEGIN [A-Z ]*PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{25,}|github_pat_[A-Za-z0-9_]{40,}|"
     rb"hf_[A-Za-z0-9]{24,}|sk-(?:proj-)?[A-Za-z0-9_-]{30,}|AKIA[A-Z0-9]{16}|Bupt[0-9]{4,}\.)"
@@ -40,7 +41,7 @@ def clean(data, name):
     public = PRIVATE_ROOT.sub(b"$EXPERIMENT_ROOT", data)
     public = PRIVATE_WIN.sub(b"", public)
     public = ACCOUNT.sub(b"experiment-user", public)
-    return public.replace(b"10.160.17.102", b"<experiment-host>")
+    return PRIVATE_IP.sub(b"<experiment-host>", public)
 
 
 def pack_text(path, rel):

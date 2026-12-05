@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import shutil
 import tarfile
+import tempfile
 import urllib.parse
 import urllib.request
 
@@ -43,8 +44,17 @@ def extract(archive, root, allowed):
             if path.exists():
                 continue
             path.parent.mkdir(parents=True, exist_ok=True)
-            with path.open("xb") as out, tar.extractfile(member) as source:
-                shutil.copyfileobj(source, out)
+            with tempfile.NamedTemporaryFile(dir=path.parent, suffix=".part", delete=False) as out:
+                temporary = Path(out.name)
+                try:
+                    with tar.extractfile(member) as source:
+                        shutil.copyfileobj(source, out)
+                    out.close()
+                    if not path.exists():
+                        temporary.replace(path)
+                finally:
+                    out.close()
+                    temporary.unlink(missing_ok=True)
 
 
 def main():

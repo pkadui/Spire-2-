@@ -8,8 +8,8 @@
     },
     {
       "name": "06b-distillation-and-rl-weights-01.tar.gz",
-      "bytes": 56838637,
-      "sha256": "22a48783380ef77eccee898eb3ecc8c507fb4ae01a9b6913663e8975e215600d"
+      "bytes": 57000255,
+      "sha256": "88aef8fb1c359f93dce5c8110e8f852e321ffaa20f03e28e20cc7ce58820dd4b"
     },
     {
       "name": "4b-action-opd-01.tar.gz",
@@ -18,8 +18,8 @@
     },
     {
       "name": "4b-action-opd-weights-01.tar.gz",
-      "bytes": 601203246,
-      "sha256": "bc6298162deb6a2a78a894bce277197d0ebc89407793aa5d5a88305237ce8477"
+      "bytes": 601238671,
+      "sha256": "4e5c11f3f808172b53931b65bb1579df00cd391d594d32ff555b0303507a8e53"
     },
     {
       "name": "4b-reason-ppo-01.tar.gz",
@@ -28,8 +28,8 @@
     },
     {
       "name": "4b-reason-ppo-weights-01.tar.gz",
-      "bytes": 674495213,
-      "sha256": "da34b1af91320329308b407acffdac1903efb50f21db17dc5b242fb3b45bb125"
+      "bytes": 674515184,
+      "sha256": "5429f70baf8110930b6fbdf30b0657fd15bb5706378bab3aea005f9f2fed46a7"
     },
     {
       "name": "4b-sft-and-evaluation-01.tar.gz",
@@ -38,13 +38,13 @@
     },
     {
       "name": "4b-sft-and-evaluation-weights-01.tar.gz",
-      "bytes": 731515728,
-      "sha256": "b2fd6beda8d3b9f3812289c4198522a0c10ad6101591bee2f7937aeda83017d8"
+      "bytes": 731458504,
+      "sha256": "e08495102659e2a2e779dbf60aa10bb403df7e006078cfcb4a9292ce94950a6c"
     },
     {
       "name": "4b-sft-and-evaluation-weights-02.tar.gz",
-      "bytes": 324306405,
-      "sha256": "01cddde1181c2549fbfb24f61ef544ab668df27632b96206c354c8a18c601563"
+      "bytes": 324994935,
+      "sha256": "26ab0f47230b57594763bcfe31b89d8089171bcb77b03898913ea0bfb72f00e6"
     },
     {
       "name": "server-source-01.tar.gz",
